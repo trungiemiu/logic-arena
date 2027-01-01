@@ -25,13 +25,19 @@ test("complete bank, valid connected regions, canonical fingerprints and unique 
     expect(
       grades.map((g) => bank.filter((p) => p.difficulty === g).length),
     ).toEqual(expected);
-    for (const p of bank) {
+    for (const grade of grades)
+      expect(
+        bank.filter((p) => p.difficulty === grade && !p.clues.length).length,
+      ).toBeGreaterThan(20);
+    for (const [i, p] of bank.entries()) {
+      const clues = n % 2 ? 0 : i < 10 ? 3 : i < 30 ? 2 : i < 60 ? 1 : 0;
+      if (p.clues.length !== clues) throw Error(p.id);
       const singles = [...new Set(p.regions)].filter(
         (r) => p.regions.indexOf(r) === p.regions.lastIndexOf(r),
       );
       if (singles.length > 1)
         throw Error("Too many singleton regions in " + p.id);
-      const key = fingerprint(p);
+      const key = fingerprint({ ...p, clues: [] });
       if (seen.has(key) || !validPuzzle(p)) throw Error(p.id);
       seen.add(key);
       const { solutions } = solve(p);

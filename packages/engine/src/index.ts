@@ -123,7 +123,7 @@ export function random(seed: number) {
     return seed / 4294967296;
   };
 }
-export function candidate(n: number, rng: () => number) {
+export function layout(n: number, rng: () => number, compact = false) {
   const pick = (k: number) => Math.floor(rng() * k);
   const shuffle = (a: number[]) => {
     for (let i = a.length - 1; i > 0; i--) {
@@ -164,14 +164,35 @@ export function candidate(n: number, rng: () => number) {
     grow(i, regions[i]);
     grow(options[pick(options.length)], regions[i]);
   }
-  while (front.length) {
-    const k = pick(front.length),
-      [i, r] = front[k];
-    front[k] = front[front.length - 1];
-    front.pop();
-    if (regions[i] < 0) grow(i, r);
+  // Keep several dominoes intact so that the smallest regions can constrain
+  // a blank board. Release a new frontier if growth leaves an isolated pocket.
+  if (compact) {
+    const active = delay + 2 + pick(Math.max(1, Math.floor(n / 2) - 1));
+    for (let k = front.length - 1; k >= 0; k--)
+      if (front[k][1] >= active) front.splice(k, 1);
   }
+  do {
+    while (front.length) {
+      const k = pick(front.length),
+        [i, r] = front[k];
+      front[k] = front[front.length - 1];
+      front.pop();
+      if (regions[i] < 0) grow(i, r);
+    }
+    if (!compact || !regions.includes(-1)) break;
+    for (let i = 0; i < regions.length; i++)
+      if (regions[i] === -1) {
+        for (const j of adjacent(i, n))
+          if (regions[j] >= delay) front.push([i, regions[j]]);
+      }
+  } while (front.length);
   if (!validRegionSizes(regions, n)) return null;
+  return { regions, target: shuffle(target) };
+}
+export function candidate(n: number, rng: () => number) {
+  const board = layout(n, rng);
+  if (!board) return null;
+  const { regions, target } = board;
   const p: Puzzle = {
     size: n,
     id: "",
@@ -180,7 +201,7 @@ export function candidate(n: number, rng: () => number) {
     difficulty: "Easy",
     generatorVersion: 2,
   };
-  for (const i of shuffle(target)) {
+  for (const i of target) {
     const { solutions, nodes } = solve(p);
     if (solutions.length === 1)
       return { p, nodes, weight: Math.log2(nodes / n) - 2 * p.clues.length };

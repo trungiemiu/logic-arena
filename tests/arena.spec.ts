@@ -28,6 +28,7 @@ test("solo", async ({ page: p }) => {
   }
   await p.locator(".m1").click();
   await hit(p, "Chơi màn 1");
+  await expect(p.locator(".cell.fixed")).toHaveCount(3);
   const cell = p.locator(".cell:not(.fixed)").first();
   await cell.click();
   await expect(cell).toHaveText("×");
@@ -82,6 +83,8 @@ test("private room", async ({ browser }) => {
   await hit(b, "Sẵn sàng");
   await hit(a, "Bắt đầu");
   await b.locator(".grid").waitFor();
+  await expect(b.locator(".cell.fixed")).toHaveCount(0);
+  await expect(a.locator(".cell.fixed")).toHaveCount(0);
   const city = await b.locator(".city").innerText();
   await b.reload();
   await hit(b, "Vào phòng");

@@ -31,8 +31,8 @@ Playwright dùng Edge trên Windows. Bài kiểm thử phòng WebRTC cần Inter
 - apps/web/src chứa React, điều khiển bàn chơi, lưu tiến độ, Web Worker và hai cách kết nối phòng.
 - packages/engine chứa luật, bộ sinh, solver và chuyển trạng thái phòng dùng chung.
 - functions chứa Firebase Callable Function. Các lệnh ghi phòng đi qua transaction.
-- npm run generate tái tạo ngân hàng v2 theo seed cố định. Giữ ID và nội dung đã phát hành khi thay phiên bản.
-- 3.700 màn chiến dịch gồm 700 màn 6×6, 1.100 màn 8×8, 1.100 màn 10×10 và 800 màn 12×12. Thêm 560 đề dự phòng cho kích thước lẻ. Độ khó phân theo phân vị log2(số nút tìm kiếm / kích thước) trừ hai lần số gợi ý cố định, chưa hiệu chỉnh bằng dữ liệu người chơi.
+- npm run generate tái tạo ngân hàng v3 theo seed cố định. Giữ ID và nội dung đã phát hành khi thay phiên bản.
+- 3.700 màn chiến dịch gồm 700 màn 6×6, 1.100 màn 8×8, 1.100 màn 10×10 và 800 màn 12×12. Thêm 560 đề dự phòng cho kích thước lẻ. Trong từng chương, 10 màn đầu có 3 biểu tượng đặt sẵn, 20 màn tiếp có 2, 30 màn tiếp có 1 và từ màn thứ 61 là bảng trống. Đấu 1v1 luôn bắt đầu với bảng trống. Trong mỗi nhóm có cùng số biểu tượng đặt sẵn, các đề được xếp theo số nút tìm kiếm cộng ba lần số điểm phân nhánh. Thứ tự chưa hiệu chỉnh bằng dữ liệu người chơi.
 - Chế độ hằng ngày chọn theo ngày UTC. Tiến độ nằm trên trình duyệt.
 
 ## Firebase tùy chọn

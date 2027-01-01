@@ -18,7 +18,7 @@ test("private room, countdown, validation, one winner, mutual rematch", () => {
       who,
       { round: r.round, op, name: "B", cats },
       now,
-      () => bank[0] as Puzzle,
+      () => bank.find((p) => !p.clues.length) as Puzzle,
     );
   };
   play(1, "join");

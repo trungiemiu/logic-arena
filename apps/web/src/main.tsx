@@ -593,8 +593,8 @@ function App({
                 connect(true),
               )}
               <small>
-                Chỉ chia sẻ mã với người bạn muốn mời. Giữ tab mở trong suốt
-                trận.
+                Hai người bắt đầu với cùng một bảng trống. Chỉ chia sẻ mã với
+                người bạn muốn mời. Giữ tab mở trong suốt trận.
               </small>
             </>,
           )}
@@ -663,7 +663,7 @@ function App({
                   {
                     new Set(
                       Object.keys(best)
-                        .filter((k) => /^v[12]-/.test(k))
+                        .filter((k) => /^v[123]-/.test(k))
                         .map((k) => k.slice(3)),
                     ).size
                   }{" "}
@@ -714,9 +714,21 @@ function App({
               </div>
               {(() => {
                 const i = bases.findIndex((x) => x >= number) - 1,
-                  t = best["v2-" + chapters[i] + "-" + (number - bases[i])];
+                  local = number - bases[i],
+                  clues =
+                    local <= 10 ? 3 : local <= 30 ? 2 : local <= 60 ? 1 : 0,
+                  t = best["v3-" + chapters[i] + "-" + local];
                 return (
-                  <small>{t ? "Kỷ lục " + clock(t) : "Chưa hoàn thành"}</small>
+                  <small>
+                    {t ? "Kỷ lục " + clock(t) : "Chưa có kỷ lục"} ·{" "}
+                    {clues ? (
+                      <>
+                        {clues} {options.skin} đặt sẵn
+                      </>
+                    ) : (
+                      "Bảng trống"
+                    )}
+                  </small>
                 );
               })()}
               <label className="check">

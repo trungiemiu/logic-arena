@@ -86,6 +86,7 @@ export function transition(
       ps.every((x) => x.ready)
     ) {
       r.puzzle = draw(r.settings);
+      if (r.puzzle.clues.length) throw Error("Đề 1v1 phải là bảng trống");
       r.round++;
       r.starts = now + 3000;
     } else throw Error("Cần hai người sẵn sàng");

@@ -60,7 +60,10 @@ export const arena = onCall(async ({ auth, data }) => {
       }
       const next = transition(state, who, data, Date.now(), (s) => {
         const pool = banks[s.size - 5].filter(
-          (p) => p.difficulty === s.difficulty && p.id !== room.last,
+          (p) =>
+            !p.clues.length &&
+            p.difficulty === s.difficulty &&
+            p.id !== room.last,
         );
         return pool[randomInt(pool.length)];
       });
