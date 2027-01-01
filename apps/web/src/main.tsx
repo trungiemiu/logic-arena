@@ -1,10 +1,10 @@
+import { Rules } from "./components/Rules";
 import { useState, useEffect, useRef, type ReactNode } from "react";
 import { createRoot } from "react-dom/client";
 import {
   Swords,
   Settings2,
-  BookOpen,
-  Cat,
+  Grid2X2,
   CalendarDays,
   Infinity as Loop,
   SlidersHorizontal,
@@ -364,16 +364,32 @@ function App({ cities, homeCity }: { cities: City[]; homeCity: string }) {
     </div>
   );
   const skins = (
-    <div className="skins">
-      {["🐱", "🐶", "🐰", "🦊", "🐼", "❤️", "⭐", "🌙", "🌸", "🌍"].map((x) => (
-        <button
-          key={x}
-          aria-pressed={x === options.skin}
-          onClick={() => change({ skin: x })}
-        >
-          {x}
-        </button>
-      ))}
+    <div className="skins" role="group" aria-label="Chọn biểu tượng">
+      {["🐱", "🐶", "🐰", "🦊", "🐼", "❤️", "⭐", "🌙", "🌸", "🌍"].map(
+        (x, i) => (
+          <button
+            key={x}
+            aria-label={
+              [
+                "Mèo",
+                "Chó",
+                "Thỏ",
+                "Cáo",
+                "Gấu trúc",
+                "Trái tim",
+                "Ngôi sao",
+                "Mặt trăng",
+                "Hoa",
+                "Trái đất",
+              ][i]
+            }
+            aria-pressed={x === options.skin}
+            onClick={() => change({ skin: x })}
+          >
+            {x}
+          </button>
+        ),
+      )}
     </div>
   );
   const primary = (label: string, fn: () => void, disabled = false) => (
@@ -432,16 +448,14 @@ function App({ cities, homeCity }: { cities: City[]; homeCity: string }) {
             }
           }}
         >
-          {front ? <Cat /> : <ArrowLeft />}
-          {front ? "Vườn Sao Mèo" : "Trang chủ"}
+          {front ? <Grid2X2 /> : <ArrowLeft />}
+          {front ? "Logic Arena" : "Trang chủ"}
         </button>
         <nav>
           {!online && <span>Ngoại tuyến</span>}
           {front && (
             <>
-              <button title="Luật chơi" onClick={() => show("rules")}>
-                <BookOpen />
-              </button>
+              <Rules skin={options.skin} onStart={() => campaign(unlocked)} />
               <button title="Cài đặt" onClick={() => show("settings")}>
                 <Settings2 />
               </button>
@@ -457,15 +471,14 @@ function App({ cities, homeCity }: { cities: City[]; homeCity: string }) {
                 <Globe2 size={16} /> WORLD TOUR &nbsp; / &nbsp; 100 THÀNH PHỐ
               </div>
               <h1>
-                Vườn Sao
-                <br />
-                <em>Mèo</em>
+                Logic <br />
+                <em>Arena</em>
                 <span>✦</span>
               </h1>
-              <p>
-                Mỗi hàng, mỗi cột, mỗi vùng một chú mèo. <br />
-                Bạn có thể tìm ra tất cả?
-              </p>
+              <div className="choose">
+                <b>Chọn biểu tượng để đặt vào ô</b>
+                {skins}
+              </div>
             </div>
             <section className="card menu">
               <div className="row">
@@ -732,28 +745,6 @@ function App({ cities, homeCity }: { cities: City[]; homeCity: string }) {
               {primary("Bắt đầu", () => another(page))}
             </>,
           )}
-        {page === "rules" &&
-          panel(
-            "Luật chơi",
-            <>
-              <p>
-                Đặt đúng một {options.skin} trong mỗi hàng, mỗi cột và mỗi vùng
-                viền đậm. Hai biểu tượng không được chạm nhau, kể cả theo đường
-                chéo.
-              </p>
-              <b>
-                ✓ {options.skin} · ·<br />　 · · {options.skin}
-              </b>
-              <p>
-                ◆ là ô cố định. Chạm hai lần hoặc nhấn Enter để đặt và gỡ. Trong
-                Beginner, chạm một lần hoặc nhấn Space để đánh dấu ×.
-              </p>
-              <small>
-                Đấu 1v1 dùng cùng một đề. Người nộp đúng trước được 1 điểm.
-              </small>
-              {primary("Chơi ngay", () => campaign(unlocked))}
-            </>,
-          )}
         {page === "settings" &&
           panel(
             "Cài đặt",
@@ -789,6 +780,7 @@ function App({ cities, homeCity }: { cities: City[]; homeCity: string }) {
           )}
         {page === "play" && match && (
           <div className="game">
+            <Rules compact skin={options.skin} />
             {status}
             {live && !live.connected && <strong>Đang chờ kết nối lại…</strong>}
             <GameBoard

@@ -1,4 +1,4 @@
-name: Cat Logic Arena
+name: Logic Arena
 on:
   push:
     branches: [main]

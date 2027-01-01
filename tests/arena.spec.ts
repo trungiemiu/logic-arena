@@ -94,3 +94,26 @@ test("private room", async ({ browser }) => {
   await expect(a.locator(".code")).toBeVisible();
   for (const p of [a, b, c]) await p.close();
 });
+
+test("Logic Arena · skin and illustrated rules", async ({ page: p }) => {
+  await p.setViewportSize({ width: 320, height: 760 });
+  await p.goto("./");
+  await expect(p).toHaveTitle("Logic Arena");
+  await hit(p, "Mặt trăng");
+  await p.reload();
+  await expect(p.getByRole("button", { name: "Mặt trăng" })).toHaveAttribute(
+    "aria-pressed",
+    "true",
+  );
+  await p.getByTitle("Luật chơi").click();
+  await expect(p.locator("dialog .sample")).toHaveCount(4);
+  await expect(p.locator(".sample").first()).toHaveText("🌙🌙🌙🌙");
+  await p.screenshot({ path: "test-results/rules.png" });
+  await hit(p, "Chơi ngay");
+  await p.locator(".cell:not(.fixed)").first().press("Enter");
+  await expect(p.locator(".cell:not(.fixed)").first()).toHaveText("🌙");
+  await p.locator(".ruleStrip").click();
+  await hit(p, "Trở lại bàn chơi");
+  await expect(p.locator(".cell:not(.fixed)").first()).toHaveText("🌙");
+  await p.screenshot({ path: "test-results/play.png" });
+});

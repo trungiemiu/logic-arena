@@ -1,4 +1,4 @@
-# Vườn Sao Mèo · Cat Logic Arena
+# Logic Arena
 
 [Chơi trên GitHub Pages](https://trungiemiu.github.io/cat-logic-arena/)
 
