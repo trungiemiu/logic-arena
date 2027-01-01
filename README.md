@@ -1,6 +1,6 @@
 # Logic Arena
 
-[Chơi trên GitHub Pages](https://trungiemiu.github.io/cat-logic-arena/)
+[Chơi trên GitHub Pages](https://trungiemiu.github.io/logic-arena/)
 
 Mỗi ván mới chọn một ảnh từ bộ 100 thành phố theo lượt xáo trộn. Mỗi bảng có tối đa một vùng màu chỉ gồm một ô. Đặt đúng một biểu tượng trong mỗi hàng, cột, vùng màu. Hai biểu tượng không được kề nhau kể cả theo đường chéo. Chạm hai lần hoặc Enter để đặt hay gỡ. Ở Beginner, chạm một lần hoặc Space để đánh dấu. Dùng các phím mũi tên để di chuyển.
 
