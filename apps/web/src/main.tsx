@@ -81,7 +81,15 @@ async function fresh(s: Settings, used: string[]) {
   await chapter(s.size);
   return draw(s, used);
 }
-function App({ cities, homeCity }: { cities: City[]; homeCity: string }) {
+function App({
+  cities,
+  homeCity: initialCity,
+}: {
+  cities: City[];
+  homeCity: string;
+}) {
+  const [homeCity, setHomeCity] = useState(initialCity);
+  const drawCity = () => bag(cities.map((c) => c.id));
   const [page, show] = useState(invite() ? modes[0] : "home"),
     [msg, warn] = useState(""),
     [busy, wait] = useState(false);
@@ -164,6 +172,7 @@ function App({ cities, homeCity }: { cities: City[]; homeCity: string }) {
     }
   }
   function begin(m: Match) {
+    setHomeCity(m.city);
     setMatch(m);
     finish(undefined);
     show("play");
@@ -184,7 +193,7 @@ function App({ cities, homeCity }: { cities: City[]; homeCity: string }) {
       p,
       mode,
       help: assisted,
-      city: homeCity,
+      city: drawCity(),
       start,
       saveKey: "board-" + start,
       level: l,
@@ -288,11 +297,12 @@ function App({ cities, homeCity }: { cities: City[]; homeCity: string }) {
           p: r.puzzle,
           mode: modes[0],
           help: r.settings.help,
-          city: read(key + "city", homeCity),
+          city: read(key + "city", "") || drawCity(),
           start: r.starts,
           saveKey: key,
         };
         save(key + "city", m.city);
+        setHomeCity(m.city);
         setMatch(m);
         if (r.winner >= 0) {
           finish({ match: m, ms: r.elapsed });
@@ -650,7 +660,13 @@ function App({ cities, homeCity }: { cities: City[]; homeCity: string }) {
               <div className="row">
                 Đã mở {unlocked} / 3.700{" "}
                 <span>
-                  {Object.keys(best).filter((k) => k.startsWith("v1-")).length}{" "}
+                  {
+                    new Set(
+                      Object.keys(best)
+                        .filter((k) => /^v[12]-/.test(k))
+                        .map((k) => k.slice(3)),
+                    ).size
+                  }{" "}
                   ✓
                 </span>
               </div>
@@ -698,7 +714,7 @@ function App({ cities, homeCity }: { cities: City[]; homeCity: string }) {
               </div>
               {(() => {
                 const i = bases.findIndex((x) => x >= number) - 1,
-                  t = best["v1-" + chapters[i] + "-" + (number - bases[i])];
+                  t = best["v2-" + chapters[i] + "-" + (number - bases[i])];
                 return (
                   <small>{t ? "Kỷ lục " + clock(t) : "Chưa hoàn thành"}</small>
                 );

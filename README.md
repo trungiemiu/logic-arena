@@ -2,7 +2,7 @@
 
 [Chơi trên GitHub Pages](https://trungiemiu.github.io/cat-logic-arena/)
 
-Đặt đúng một biểu tượng trong mỗi hàng, cột, vùng màu. Hai biểu tượng không được kề nhau kể cả theo đường chéo. Chạm hai lần hoặc Enter để đặt hay gỡ. Ở Beginner, chạm một lần hoặc Space để đánh dấu. Dùng các phím mũi tên để di chuyển.
+Mỗi ván mới chọn một ảnh từ bộ 100 thành phố theo lượt xáo trộn. Mỗi bảng có tối đa một vùng màu chỉ gồm một ô. Đặt đúng một biểu tượng trong mỗi hàng, cột, vùng màu. Hai biểu tượng không được kề nhau kể cả theo đường chéo. Chạm hai lần hoặc Enter để đặt hay gỡ. Ở Beginner, chạm một lần hoặc Space để đánh dấu. Dùng các phím mũi tên để di chuyển.
 
 ## Đấu 1v1 trong phòng riêng
 
@@ -31,7 +31,7 @@ Playwright dùng Edge trên Windows. Bài kiểm thử phòng WebRTC cần Inter
 - apps/web/src chứa React, điều khiển bàn chơi, lưu tiến độ, Web Worker và hai cách kết nối phòng.
 - packages/engine chứa luật, bộ sinh, solver và chuyển trạng thái phòng dùng chung.
 - functions chứa Firebase Callable Function. Các lệnh ghi phòng đi qua transaction.
-- npm run generate tái tạo ngân hàng v1 theo seed cố định. Giữ ID và nội dung đã phát hành khi thay phiên bản.
+- npm run generate tái tạo ngân hàng v2 theo seed cố định. Giữ ID và nội dung đã phát hành khi thay phiên bản.
 - 3.700 màn chiến dịch gồm 700 màn 6×6, 1.100 màn 8×8, 1.100 màn 10×10 và 800 màn 12×12. Thêm 560 đề dự phòng cho kích thước lẻ. Độ khó phân theo phân vị log2(số nút tìm kiếm / kích thước) trừ hai lần số gợi ý cố định, chưa hiệu chỉnh bằng dữ liệu người chơi.
 - Chế độ hằng ngày chọn theo ngày UTC. Tiến độ nằm trên trình duyệt.
 
@@ -44,4 +44,3 @@ Khi có dự án Firebase được phép triển khai, kiểm tra chi phí trư�
 ## Nguồn ảnh
 
 [Xem thông tin từng ảnh](apps/web/public/backgrounds/manifest.json). Ảnh từ Wikimedia Commons được đổi kích thước và chuyển WebP. Mỗi ảnh giữ giấy phép riêng ghi trong manifest và mục © Ảnh trên màn hình, gồm liên kết tác giả, bản gốc và giấy phép. Các bản chuyển đổi CC BY-SA tiếp tục áp dụng cùng giấy phép.
-

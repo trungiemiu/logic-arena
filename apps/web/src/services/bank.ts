@@ -3,7 +3,7 @@ import type { Settings } from "../../../../packages/engine/src/room";
 const cache = new Map<number, Puzzle[]>();
 export async function chapter(n: number) {
   if (!cache.has(n)) {
-    const res = await fetch("./bank/" + n + ".json");
+    const res = await fetch("./bank/" + n + ".json?v=2");
     if (!res.ok) throw Error("Không tải được chương này");
     cache.set(n, await res.json());
   }

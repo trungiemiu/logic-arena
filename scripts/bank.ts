@@ -29,7 +29,7 @@ for (let n = 5; n <= 12; n++) {
     bank: Puzzle[] = [];
   let rejects = 0,
     duplicates = 0;
-  while (items.length < total * 1.3) {
+  while (items.length < total * 1.65) {
     const c = candidate(n, rng);
     if (!c) {
       rejects++;
@@ -56,7 +56,7 @@ for (let n = 5; n <= 12; n++) {
       const c = pool[Math.floor((i * pool.length) / count)];
       if (!c || pool.length < count) throw Error("insufficient pool");
       const p = c.p;
-      p.id = "v1-" + n + "-" + (bank.length + 1);
+      p.id = "v2-" + n + "-" + (bank.length + 1);
       p.difficulty = grades[g];
       const s = solve(p).solutions;
       if (!validPuzzle(p) || s.length !== 1 || !valid(p, s[0]))

@@ -26,6 +26,11 @@ test("complete bank, valid connected regions, canonical fingerprints and unique 
       grades.map((g) => bank.filter((p) => p.difficulty === g).length),
     ).toEqual(expected);
     for (const p of bank) {
+      const singles = [...new Set(p.regions)].filter(
+        (r) => p.regions.indexOf(r) === p.regions.lastIndexOf(r),
+      );
+      if (singles.length > 1)
+        throw Error("Too many singleton regions in " + p.id);
       const key = fingerprint(p);
       if (seen.has(key) || !validPuzzle(p)) throw Error(p.id);
       seen.add(key);

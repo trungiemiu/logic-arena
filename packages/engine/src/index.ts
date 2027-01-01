@@ -16,6 +16,13 @@ export function adjacent(i: number, n: number) {
       (Math.floor(i / n) === Math.floor(j / n) || i % n === j % n),
   );
 }
+export function validRegionSizes(regions: number[], n: number) {
+  const counts = Array<number>(n).fill(0);
+  for (const r of regions) counts[r]++;
+  return (
+    counts.every((x) => x > 0) && counts.filter((x) => x === 1).length <= 1
+  );
+}
 export function validPuzzle(p: Puzzle) {
   const { size: n, regions: r, clues } = p;
   if (
@@ -23,6 +30,7 @@ export function validPuzzle(p: Puzzle) {
     n < 5 ||
     n > 12 ||
     r.length !== n * n ||
+    !validRegionSizes(r, n) ||
     !r.every((x) => Number.isInteger(x) && x >= 0 && x < n) ||
     new Set(clues).size !== clues.length ||
     !clues.every((x) => Number.isInteger(x) && x >= 0 && x < n * n)
@@ -146,11 +154,16 @@ export function candidate(n: number, rng: () => number) {
     regions[i] = r;
     for (const j of adjacent(i, n)) if (regions[j] < 0) front.push([j, r]);
   }
-  // Let some seeds expand later, producing small regions that constrain the search.
+  // Reserve at most one single-cell region and expand every other seed before random growth.
   const seeds = shuffle(target.slice()),
-    delay = pick(n - 1);
+    delay = pick(2);
   seeds.forEach((i, r) => (regions[i] = r));
-  seeds.slice(delay).forEach((i) => grow(i, regions[i]));
+  for (const i of seeds.slice(delay)) {
+    const options = adjacent(i, n).filter((j) => regions[j] < 0);
+    if (!options.length) return null;
+    grow(i, regions[i]);
+    grow(options[pick(options.length)], regions[i]);
+  }
   while (front.length) {
     const k = pick(front.length),
       [i, r] = front[k];
@@ -158,13 +171,14 @@ export function candidate(n: number, rng: () => number) {
     front.pop();
     if (regions[i] < 0) grow(i, r);
   }
+  if (!validRegionSizes(regions, n)) return null;
   const p: Puzzle = {
     size: n,
     id: "",
     regions,
     clues: [],
     difficulty: "Easy",
-    generatorVersion: 1,
+    generatorVersion: 2,
   };
   for (const i of shuffle(target)) {
     const { solutions, nodes } = solve(p);

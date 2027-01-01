@@ -41,6 +41,9 @@ test("solo", async ({ page: p }) => {
   await expect(p.locator(".won")).toBeVisible();
   expect(await p.locator(".city").innerText()).toBe(city);
   await expect(p.locator(".fireworks")).toHaveCount(0, { timeout: 6500 });
+  await hit(p, "Màn tiếp theo");
+  await expect(p.locator(".grid")).toBeVisible();
+  expect(await p.locator(".city").innerText()).not.toBe(city);
   for (const i of [2, 3, 4]) {
     await p.locator(".brand").click();
     await p.locator(".m" + i).click();

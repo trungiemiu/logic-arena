@@ -26,13 +26,17 @@ export const clock = (ms: number) =>
 export const day = (offset = 0) =>
   new Date(Date.now() + 86400000 * offset).toISOString().slice(0, 10);
 export function bag(ids: string[]) {
-  const old = read("last", "");
+  // Keep a short history across shuffle boundaries as well.
+  const recent = read<string[]>("cityHistory", [read("last", "")]);
   let pool = read<string[]>("bag", []).filter((i) => ids.includes(i));
   if (!pool.length) pool = ids.slice();
-  let i = Math.floor(Math.random() * pool.length);
-  if (pool[i] === old && pool.length > 1) i = (i + 1) % pool.length;
-  const id = pool.splice(i, 1)[0];
-  save("bag", pool);
-  save("last", id);
+  const fresh = pool.filter((id) => !recent.includes(id));
+  const candidates = fresh.length ? fresh : pool;
+  const id = candidates[Math.floor(Math.random() * candidates.length)];
+  save(
+    "bag",
+    pool.filter((x) => x !== id),
+  );
+  save("cityHistory", [...recent, id].slice(-Math.min(15, ids.length - 1)));
   return id;
 }
