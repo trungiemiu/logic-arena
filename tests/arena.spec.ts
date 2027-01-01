@@ -42,7 +42,7 @@ test("solo", async ({ page: p }) => {
   expect(await p.locator(".city").innerText()).toBe(city);
   await expect(p.locator(".fireworks")).toHaveCount(0, { timeout: 6500 });
   for (const i of [2, 3, 4]) {
-    await hit(p, "Trang chủ").catch(() => p.locator(".brand").click());
+    await p.locator(".brand").click();
     await p.locator(".m" + i).click();
     await hit(p, "Bắt đầu");
     await solveBoard(p);
@@ -79,6 +79,11 @@ test("private room", async ({ browser }) => {
   await hit(b, "Sẵn sàng");
   await hit(a, "Bắt đầu");
   await b.locator(".grid").waitFor();
+  const city = await b.locator(".city").innerText();
+  await b.reload();
+  await hit(b, "Vào phòng");
+  await b.locator(".grid").waitFor({ timeout: 20000 });
+  expect(await b.locator(".city").innerText()).toBe(city);
   await hit(b, "Nộp bài");
   await expect(b.locator("aside")).toBeVisible();
   await solveBoard(a);

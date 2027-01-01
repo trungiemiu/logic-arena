@@ -37,10 +37,11 @@ Playwright dùng Edge trên Windows. Bài kiểm thử phòng WebRTC cần Inter
 
 ## Firebase tùy chọn
 
-Cài Firebase CLI và Java tương thích. Chạy npm run emulators trong terminal thứ nhất. Chép .env.example thành apps/web/.env.local, đặt VITE_USE_EMULATORS=true rồi chạy npm run dev trong terminal khác. Dùng hai hồ sơ trình duyệt riêng biệt.
+Cài Firebase CLI và Java tương thích. Chạy npm run emulators trong terminal thứ nhất. Chép .env.example thành apps/web/.env.local, đặt VITE_USE_EMULATORS=true rồi chạy npm run dev trong terminal khác. Dùng hai hồ sơ trình duyệt riêng biệt. Chạy npm run test:emulator để kiểm tra phân quyền và hai lượt nộp đồng thời trên máy.
 
 Khi có dự án Firebase được phép triển khai, kiểm tra chi phí trước khi bật Functions. Bật Anonymous Auth, Firestore và thêm domain Pages. Chạy npm run build, kiểm tra emulator, sau đó với quyền phù hợp chạy firebase deploy --only firestore:rules,functions --project PROJECT_ID. Đặt các biến VITE_FIREBASE_* của web app trong GitHub Actions Variables, region mặc định us-central1, chạy lại workflow Pages. Không đưa khóa quản trị vào frontend.
 
 ## Nguồn ảnh
 
 [Xem thông tin từng ảnh](apps/web/public/backgrounds/manifest.json). Ảnh từ Wikimedia Commons được đổi kích thước và chuyển WebP. Mỗi ảnh giữ giấy phép riêng ghi trong manifest và mục © Ảnh trên màn hình, gồm liên kết tác giả, bản gốc và giấy phép. Các bản chuyển đổi CC BY-SA tiếp tục áp dụng cùng giấy phép.
+

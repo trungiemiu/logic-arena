@@ -16,21 +16,22 @@
     "test:e2e": "playwright test",
     "generate": "tsx scripts/bank.ts",
     "assets": "tsx scripts/assets.ts",
-    "emulators": "npm run build -w functions && firebase emulators:start --project demo-catlogic"
+    "emulators": "npm run build -w functions && firebase emulators:start --project demo-catlogic",
+    "test:emulator": "tsx scripts/emulator.ts"
   },
   "devDependencies": {
-    "typescript": "~5.9.3",
-    "vite": "^7.2.0",
-    "vitest": "^4.0.0",
-    "tsx": "^4",
-    "esbuild": "^0.27.0",
-    "eslint": "^9",
-    "typescript-eslint": "^8",
     "@playwright/test": "^1.56",
     "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "esbuild": "^0.27.0",
+    "eslint": "^9",
+    "prettier": "^3",
     "sharp": "^0.34",
-    "prettier": "^3"
+    "tsx": "^4",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8",
+    "vite": "^7.2.0",
+    "vitest": "^4.0.0"
   }
 }
