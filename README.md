@@ -1,0 +1,46 @@
+# Vườn Sao Mèo · Cat Logic Arena
+
+[Chơi trên GitHub Pages](https://trungiemiu.github.io/cat-logic-arena/)
+
+Đặt đúng một biểu tượng trong mỗi hàng, cột, vùng màu. Hai biểu tượng không được kề nhau kể cả theo đường chéo. Chạm hai lần hoặc Enter để đặt hay gỡ. Ở Beginner, chạm một lần hoặc Space để đánh dấu. Dùng các phím mũi tên để di chuyển.
+
+## Đấu 1v1 trong phòng riêng
+
+1. Chọn **Đấu 1v1**, nhập biệt danh, đặt kích thước và độ khó, bấm **Tạo phòng riêng**.
+2. Bấm mã phòng để chép link và gửi riêng cho bạn. Bạn chơi có thể nhập mã 6 ký tự trực tiếp.
+3. Cả hai bấm **Sẵn sàng**. Chủ phòng bấm **Bắt đầu**. Mỗi người tự giải trên bảng riêng, người nộp đúng trước nhận một điểm.
+4. Cả hai chọn **Đấu lại** để trở về phòng chờ. Phòng hết hạn sau 2 giờ.
+
+Bản Pages mặc định dùng WebRTC qua PeerJS Cloud để tìm nhau. Chủ phòng xử lý lượt nộp và tính điểm. Giữ tab chủ phòng mở. Người có mã có thể vào ghế trống, vì vậy chỉ gửi cho người được mời. Trình duyệt trao đổi thông tin kết nối mạng khi thiết lập WebRTC. Không dùng cho thi đấu có giải thưởng. Một số mạng chặn kết nối trực tiếp. Khi tải lại, dùng cùng trình duyệt và link mời để kết nối lại. Không gửi từng thao tác cho đối phương.
+
+## Chạy trên máy với Node 22.12+
+
+```sh
+npm ci
+npm run dev
+npm run lint
+npm run typecheck
+npm test
+npm run assets
+npm run test:e2e
+npm run build
+```
+
+Playwright dùng Edge trên Windows. Bài kiểm thử phòng WebRTC cần Internet. GitHub Actions kiểm tra mã, đề và ảnh rồi xuất bản apps/web/dist từ main. Trong Settings → Pages chọn GitHub Actions. Vite dùng đường dẫn tương đối, link phòng dùng hash.
+
+- apps/web/src chứa React, điều khiển bàn chơi, lưu tiến độ, Web Worker và hai cách kết nối phòng.
+- packages/engine chứa luật, bộ sinh, solver và chuyển trạng thái phòng dùng chung.
+- functions chứa Firebase Callable Function. Các lệnh ghi phòng đi qua transaction.
+- npm run generate tái tạo ngân hàng v1 theo seed cố định. Giữ ID và nội dung đã phát hành khi thay phiên bản.
+- 3.700 màn chiến dịch gồm 700 màn 6×6, 1.100 màn 8×8, 1.100 màn 10×10 và 800 màn 12×12. Thêm 560 đề dự phòng cho kích thước lẻ. Độ khó phân theo phân vị log2(số nút tìm kiếm / kích thước) trừ hai lần số gợi ý cố định, chưa hiệu chỉnh bằng dữ liệu người chơi.
+- Chế độ hằng ngày chọn theo ngày UTC. Tiến độ nằm trên trình duyệt.
+
+## Firebase tùy chọn
+
+Cài Firebase CLI và Java tương thích. Chạy npm run emulators trong terminal thứ nhất. Chép .env.example thành apps/web/.env.local, đặt VITE_USE_EMULATORS=true rồi chạy npm run dev trong terminal khác. Dùng hai hồ sơ trình duyệt riêng biệt.
+
+Khi có dự án Firebase được phép triển khai, kiểm tra chi phí trước khi bật Functions. Bật Anonymous Auth, Firestore và thêm domain Pages. Chạy npm run build, kiểm tra emulator, sau đó với quyền phù hợp chạy firebase deploy --only firestore:rules,functions --project PROJECT_ID. Đặt các biến VITE_FIREBASE_* của web app trong GitHub Actions Variables, region mặc định us-central1, chạy lại workflow Pages. Không đưa khóa quản trị vào frontend.
+
+## Nguồn ảnh
+
+[Xem thông tin từng ảnh](apps/web/public/backgrounds/manifest.json). Ảnh từ Wikimedia Commons được đổi kích thước và chuyển WebP. Mỗi ảnh giữ giấy phép riêng ghi trong manifest và mục © Ảnh trên màn hình, gồm liên kết tác giả, bản gốc và giấy phép. Các bản chuyển đổi CC BY-SA tiếp tục áp dụng cùng giấy phép.

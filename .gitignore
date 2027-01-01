@@ -1,0 +1,11 @@
+node_modules/
+.tools/
+dist/
+functions/lib/
+*.log
+.env*
+!.env.example
+.firebase/
+test-results/
+playwright-report/
+README(1).md

@@ -1,0 +1,1 @@
+{"name":"web","private":true,"type":"module","dependencies":{"firebase":"^12","lucide-react":"^0.560.0","peerjs":"^1.5.5","react":"^19","react-dom":"^19"}}

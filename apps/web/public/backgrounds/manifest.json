@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "c1",
+    "city": "Tokyo",
+    "country": "Japan",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Tokyo, Japan",
+    "desktop": {
+      "path": "c1-desktop.webp",
+      "width": 1280,
+      "height": 682
+    },
+    "mobile": {
+      "path": "c1-mobile.webp",
+      "width": 768,
+      "height": 409
+    },
+    "author": "Morio",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Skyscrapers_of_Shinjuku_2009_January.jpg · Morio · CC BY-SA 3.0 · resized / WebP"
+  },
+  {
+    "id": "c2",
+    "city": "Kyoto",
+    "country": "Japan",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Kyoto, Japan",
+    "desktop": {
+      "path": "c2-desktop.webp",
+      "width": 1280,
+      "height": 845
+    },
+    "mobile": {
+      "path": "c2-mobile.webp",
+      "width": 768,
+      "height": 507
+    },
+    "author": "Martin Falbisoner",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg · Martin Falbisoner · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c3",
+    "city": "Osaka",
+    "country": "Japan",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Osaka, Japan",
+    "desktop": {
+      "path": "c3-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c3-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "663highland",
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "attribution": "Osaka_Castle_03bs3200.jpg · 663highland · CC BY 2.5 · resized / WebP"
+  },
+  {
+    "id": "c4",
+    "city": "Yokohama",
+    "country": "Japan",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Yokohama, Japan",
+    "desktop": {
+      "path": "c4-desktop.webp",
+      "width": 1280,
+      "height": 720
+    },
+    "mobile": {
+      "path": "c4-mobile.webp",
+      "width": 768,
+      "height": 432
+    },
+    "author": "Akonnchiroll",
+    "source": "https://commons.wikimedia.org/wiki/File:Minato_Mirai.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Minato_Mirai.jpg · Akonnchiroll · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c5",
+    "city": "Seoul",
+    "country": "South Korea",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Seoul, South Korea",
+    "desktop": {
+      "path": "c5-desktop.webp",
+      "width": 1280,
+      "height": 964
+    },
+    "mobile": {
+      "path": "c5-mobile.webp",
+      "width": 768,
+      "height": 578
+    },
+    "author": "Eunmi Park",
+    "source": "https://commons.wikimedia.org/wiki/File:%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "중화전의_낮.jpg · Eunmi Park · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c6",
+    "city": "Busan",
+    "country": "South Korea",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Busan, South Korea",
+    "desktop": {
+      "path": "c6-desktop.webp",
+      "width": 1280,
+      "height": 764
+    },
+    "mobile": {
+      "path": "c6-mobile.webp",
+      "width": 768,
+      "height": 458
+    },
+    "author": "lumoplank",
+    "source": "https://commons.wikimedia.org/wiki/File:Gwangan_Bridge_and_Gwangalli_Beach_-_Gwangalli2721.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Gwangan Bridge and Gwangalli Beach - Gwangalli2721.jpg · lumoplank · CC0 · resized / WebP"
+  },
+  {
+    "id": "c7",
+    "city": "Taipei",
+    "country": "Taiwan",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Taipei, Taiwan",
+    "desktop": {
+      "path": "c7-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c7-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "毛貓大少爺",
+    "source": "https://commons.wikimedia.org/wiki/File:Taipei_Skyline_2022.06.29.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Taipei_Skyline_2022.06.29.jpg · 毛貓大少爺 · CC BY-SA 2.0 · resized / WebP"
+  },
+  {
+    "id": "c8",
+    "city": "Kaohsiung",
+    "country": "Taiwan",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Kaohsiung, Taiwan",
+    "desktop": {
+      "path": "c8-desktop.webp",
+      "width": 1280,
+      "height": 790
+    },
+    "mobile": {
+      "path": "c8-mobile.webp",
+      "width": 768,
+      "height": 474
+    },
+    "author": "Heeheemalu",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaohsiung-skyline-2018.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Kaohsiung-skyline-2018.jpg · Heeheemalu · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c9",
+    "city": "Singapore",
+    "country": "Singapore",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Singapore, Singapore",
+    "desktop": {
+      "path": "c9-desktop.webp",
+      "width": 1280,
+      "height": 338
+    },
+    "mobile": {
+      "path": "c9-mobile.webp",
+      "width": 768,
+      "height": 203
+    },
+    "author": "Ray in Manila",
+    "source": "https://commons.wikimedia.org/wiki/File:Marina_Bay,_Financial_District_and_Singapore_River_(35622190292).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Marina Bay, Financial District and Singapore River (35622190292).jpg · Ray in Manila · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c10",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Bangkok, Thailand",
+    "desktop": {
+      "path": "c10-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c10-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "Ninara from Helsinki, Finland",
+    "source": "https://commons.wikimedia.org/wiki/File:4Y1A1159_Bangkok_(33536795515).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "4Y1A1159_Bangkok_(33536795515).jpg · Ninara from Helsinki, Finland · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c11",
+    "city": "Chiang Mai",
+    "country": "Thailand",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Chiang Mai, Thailand",
+    "desktop": {
+      "path": "c11-desktop.webp",
+      "width": 1280,
+      "height": 855
+    },
+    "mobile": {
+      "path": "c11-mobile.webp",
+      "width": 768,
+      "height": 513
+    },
+    "author": "Nawit science",
+    "source": "https://commons.wikimedia.org/wiki/File:0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "0020-วัดพระสิงห์วรมหาวิหาร.jpg · Nawit science · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c12",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Kuala Lumpur, Malaysia",
+    "desktop": {
+      "path": "c12-desktop.webp",
+      "width": 1280,
+      "height": 721
+    },
+    "mobile": {
+      "path": "c12-mobile.webp",
+      "width": 768,
+      "height": 433
+    },
+    "author": "Renek78",
+    "source": "https://commons.wikimedia.org/wiki/File:Bukit_Bintang_Junction_in_2023.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Bukit_Bintang_Junction_in_2023.jpg · Renek78 · CC0 · resized / WebP"
+  },
+  {
+    "id": "c13",
+    "city": "George Town",
+    "country": "Malaysia",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "George Town, Malaysia",
+    "desktop": {
+      "path": "c13-desktop.webp",
+      "width": 1280,
+      "height": 720
+    },
+    "mobile": {
+      "path": "c13-mobile.webp",
+      "width": 768,
+      "height": 432
+    },
+    "author": "HundenvonPenang",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_George_Town,_Penang_at_night_Nov2024-29-17.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Skyline_of_George_Town,_Penang_at_night_Nov2024-29-17.jpg · HundenvonPenang · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c14",
+    "city": "Hanoi",
+    "country": "Vietnam",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Hanoi, Vietnam",
+    "desktop": {
+      "path": "c14-desktop.webp",
+      "width": 1280,
+      "height": 683
+    },
+    "mobile": {
+      "path": "c14-mobile.webp",
+      "width": 768,
+      "height": 410
+    },
+    "author": "Quangnlnhe182394",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanoi_skyline_with_Ba_Vi_Mountain.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Hanoi_skyline_with_Ba_Vi_Mountain.jpg · Quangnlnhe182394 · CC0 · resized / WebP"
+  },
+  {
+    "id": "c15",
+    "city": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Ho Chi Minh City, Vietnam",
+    "desktop": {
+      "path": "c15-desktop.webp",
+      "width": 1280,
+      "height": 982
+    },
+    "mobile": {
+      "path": "c15-mobile.webp",
+      "width": 768,
+      "height": 589
+    },
+    "author": "Steffen Schmitz (more photos)",
+    "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_City_Hall,_2020-01_CN-03.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Ho_Chi_Minh_City,_City_Hall,_2020-01_CN-03.jpg · Steffen Schmitz (more photos) · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c16",
+    "city": "Da Nang",
+    "country": "Vietnam",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Da Nang, Vietnam",
+    "desktop": {
+      "path": "c16-desktop.webp",
+      "width": 1280,
+      "height": 670
+    },
+    "mobile": {
+      "path": "c16-mobile.webp",
+      "width": 768,
+      "height": 402
+    },
+    "author": "Somerset999",
+    "source": "https://commons.wikimedia.org/wiki/File:Dragon_Bridge,_Da_Nang_during_day_-_20230819_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Dragon_Bridge,_Da_Nang_during_day_-_20230819_(cropped).jpg · Somerset999 · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c17",
+    "city": "Hoi An",
+    "country": "Vietnam",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Hoi An, Vietnam",
+    "desktop": {
+      "path": "c17-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c17-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "source": "https://commons.wikimedia.org/wiki/File:Hoi_An_(I).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "attribution": "Hoi_An_(I).jpg · This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract. · CC BY 4.0 · resized / WebP"
+  },
+  {
+    "id": "c18",
+    "city": "Hong Kong",
+    "country": "China",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Hong Kong, China",
+    "desktop": {
+      "path": "c18-desktop.webp",
+      "width": 1280,
+      "height": 427
+    },
+    "mobile": {
+      "path": "c18-mobile.webp",
+      "width": 768,
+      "height": 256
+    },
+    "author": "Simeon W from Wellington, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_view_from_the_peak_2017.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Hong Kong Skyline view from the peak 2017.jpg · Simeon W from Wellington, New Zealand · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c19",
+    "city": "Shanghai",
+    "country": "China",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Shanghai, China",
+    "desktop": {
+      "path": "c19-desktop.webp",
+      "width": 1280,
+      "height": 855
+    },
+    "mobile": {
+      "path": "c19-mobile.webp",
+      "width": 768,
+      "height": 513
+    },
+    "author": "xiquinhosilva",
+    "source": "https://commons.wikimedia.org/wiki/File:Huangpu_Park_20124-Shanghai_(32208802494).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Huangpu_Park_20124-Shanghai_(32208802494).jpg · xiquinhosilva · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c20",
+    "city": "Beijing",
+    "country": "China",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Beijing, China",
+    "desktop": {
+      "path": "c20-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c20-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "N509FZ",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955)_(1).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "attribution": "Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955)_(1).jpg · N509FZ · CC BY 4.0 · resized / WebP"
+  },
+  {
+    "id": "c21",
+    "city": "Hangzhou",
+    "country": "China",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Hangzhou, China",
+    "desktop": {
+      "path": "c21-desktop.webp",
+      "width": 1280,
+      "height": 628
+    },
+    "mobile": {
+      "path": "c21-mobile.webp",
+      "width": 768,
+      "height": 377
+    },
+    "author": "EditQ",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E%E9%92%B1%E6%B1%9F%E6%96%B0%E5%9F%8E_4_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "杭州钱江新城_4_(cropped).jpg · EditQ · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c22",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Dubai, United Arab Emirates",
+    "desktop": {
+      "path": "c22-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c22-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "Norlando Pobre",
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai_Marina_Skyline.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Dubai Marina Skyline.jpg · Norlando Pobre · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c23",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Abu Dhabi, United Arab Emirates",
+    "desktop": {
+      "path": "c23-desktop.webp",
+      "width": 1280,
+      "height": 703
+    },
+    "mobile": {
+      "path": "c23-mobile.webp",
+      "width": 768,
+      "height": 422
+    },
+    "author": "Wadiia",
+    "source": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Abu_dhabi_skylines_2014.jpg · Wadiia · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c24",
+    "city": "Doha",
+    "country": "Qatar",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Doha, Qatar",
+    "desktop": {
+      "path": "c24-desktop.webp",
+      "width": 1280,
+      "height": 852
+    },
+    "mobile": {
+      "path": "c24-mobile.webp",
+      "width": 768,
+      "height": 511
+    },
+    "author": "Alex Sergeev (www.asergeev.com)",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Pearl_Marina_in_Nov_2013.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "The_Pearl_Marina_in_Nov_2013.jpg · Alex Sergeev (www.asergeev.com) · CC BY-SA 3.0 · resized / WebP"
+  },
+  {
+    "id": "c25",
+    "city": "Muscat",
+    "country": "Oman",
+    "collection": "Asia",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Muscat, Oman",
+    "desktop": {
+      "path": "c25-desktop.webp",
+      "width": 1280,
+      "height": 848
+    },
+    "mobile": {
+      "path": "c25-mobile.webp",
+      "width": 768,
+      "height": 509
+    },
+    "author": "Tristan",
+    "source": "https://commons.wikimedia.org/wiki/File:Al_Alam_Palace.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Al_Alam_Palace.jpg · Tristan · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c26",
+    "city": "Paris",
+    "country": "France",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Paris, France",
+    "desktop": {
+      "path": "c26-desktop.webp",
+      "width": 1280,
+      "height": 800
+    },
+    "mobile": {
+      "path": "c26-mobile.webp",
+      "width": 768,
+      "height": 480
+    },
+    "author": "Yann Caradec from Paris, France",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_août_2014_(2).jpg · Yann Caradec from Paris, France · CC BY-SA 2.0 · resized / WebP"
+  },
+  {
+    "id": "c27",
+    "city": "Nice",
+    "country": "France",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Nice, France",
+    "desktop": {
+      "path": "c27-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c27-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_Nice_IMG_1255.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Promenade_des_Anglais_Nice_IMG_1255.jpg · Alexander Migl · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c28",
+    "city": "Lyon",
+    "country": "France",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Lyon, France",
+    "desktop": {
+      "path": "c28-desktop.webp",
+      "width": 1280,
+      "height": 856
+    },
+    "mobile": {
+      "path": "c28-mobile.webp",
+      "width": 768,
+      "height": 514
+    },
+    "author": "Aldg692VX",
+    "source": "https://commons.wikimedia.org/wiki/File:Lyon-part-dieu-2023.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Lyon-part-dieu-2023.jpg · Aldg692VX · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c29",
+    "city": "London",
+    "country": "United Kingdom",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "London, United Kingdom",
+    "desktop": {
+      "path": "c29-desktop.webp",
+      "width": 1280,
+      "height": 720
+    },
+    "mobile": {
+      "path": "c29-mobile.webp",
+      "width": 768,
+      "height": 432
+    },
+    "author": "Ilya Grigorik",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "London_Skyline_(125508655).jpeg · Ilya Grigorik · CC BY-SA 3.0 · resized / WebP"
+  },
+  {
+    "id": "c30",
+    "city": "Edinburgh",
+    "country": "United Kingdom",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Edinburgh, United Kingdom",
+    "desktop": {
+      "path": "c30-desktop.webp",
+      "width": 1280,
+      "height": 720
+    },
+    "mobile": {
+      "path": "c30-mobile.webp",
+      "width": 768,
+      "height": 432
+    },
+    "author": "Andrew Colin",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Edinburgh.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Skyline_of_Edinburgh.jpg · Andrew Colin · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c31",
+    "city": "Bath",
+    "country": "United Kingdom",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Bath, United Kingdom",
+    "desktop": {
+      "path": "c31-desktop.webp",
+      "width": 1280,
+      "height": 1114
+    },
+    "mobile": {
+      "path": "c31-mobile.webp",
+      "width": 768,
+      "height": 668
+    },
+    "author": "Diliff",
+    "source": "https://commons.wikimedia.org/wiki/File:Roman_Baths_in_Bath_Spa,_England_-_July_2006.jpg",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "attribution": "Roman_Baths_in_Bath_Spa,_England_-_July_2006.jpg · Diliff · CC BY 2.5 · resized / WebP"
+  },
+  {
+    "id": "c32",
+    "city": "Dublin",
+    "country": "Ireland",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Dublin, Ireland",
+    "desktop": {
+      "path": "c32-desktop.webp",
+      "width": 1280,
+      "height": 720
+    },
+    "mobile": {
+      "path": "c32-mobile.webp",
+      "width": 768,
+      "height": 432
+    },
+    "author": "瑞丽江的河水",
+    "source": "https://commons.wikimedia.org/wiki/File:Dublin_-_aerial_-_2025-07-07_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Dublin_-_aerial_-_2025-07-07_01.jpg · 瑞丽江的河水 · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c33",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Amsterdam, Netherlands",
+    "desktop": {
+      "path": "c33-desktop.webp",
+      "width": 1280,
+      "height": 854
+    },
+    "mobile": {
+      "path": "c33-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "Andrés Barrios",
+    "source": "https://commons.wikimedia.org/wiki/File:Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Imagen_de_los_canales_concéntricos_en_Ámsterdam.png · Andrés Barrios · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c34",
+    "city": "Istanbul",
+    "country": "Türkiye",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Istanbul, Türkiye",
+    "desktop": {
+      "path": "c34-desktop.webp",
+      "width": 1280,
+      "height": 618
+    },
+    "mobile": {
+      "path": "c34-mobile.webp",
+      "width": 768,
+      "height": 371
+    },
+    "author": "Hunanuk",
+    "source": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Historical_peninsula_and_modern_skyline_of_Istanbul.jpg · Hunanuk · CC0 · resized / WebP"
+  },
+  {
+    "id": "c35",
+    "city": "Brussels",
+    "country": "Belgium",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Brussels, Belgium",
+    "desktop": {
+      "path": "c35-desktop.webp",
+      "width": 1280,
+      "height": 768
+    },
+    "mobile": {
+      "path": "c35-mobile.webp",
+      "width": 768,
+      "height": 461
+    },
+    "author": "Francisco Conde Sánchez",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Place_Bruselas_2.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Grand_Place_Bruselas_2.jpg · Francisco Conde Sánchez · CC BY-SA 3.0 · resized / WebP"
+  },
+  {
+    "id": "c36",
+    "city": "Bruges",
+    "country": "Belgium",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Bruges, Belgium",
+    "desktop": {
+      "path": "c36-desktop.webp",
+      "width": 1280,
+      "height": 820
+    },
+    "mobile": {
+      "path": "c36-mobile.webp",
+      "width": 768,
+      "height": 492
+    },
+    "author": "Zairon",
+    "source": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_Blick_vom_Belfried_4.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Brügge_Blick_vom_Belfried_4.jpg · Zairon · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c37",
+    "city": "Berlin",
+    "country": "Germany",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Berlin, Germany",
+    "desktop": {
+      "path": "c37-desktop.webp",
+      "width": 1280,
+      "height": 746
+    },
+    "mobile": {
+      "path": "c37-mobile.webp",
+      "width": 768,
+      "height": 448
+    },
+    "author": "File:Museumsinsel Berlin Juli 2021 1 (cropped).jpg: Kasa Fue derivative work: Georgfotoart",
+    "source": "https://commons.wikimedia.org/wiki/File:Museumsinsel_Berlin_Juli_2021_1_(cropped)_b.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Museumsinsel_Berlin_Juli_2021_1_(cropped)_b.jpg · File:Museumsinsel Berlin Juli 2021 1 (cropped).jpg: Kasa Fue derivative work: Georgfotoart · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c38",
+    "city": "Munich",
+    "country": "Germany",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Munich, Germany",
+    "desktop": {
+      "path": "c38-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c38-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "Martin Falbisoner",
+    "source": "https://commons.wikimedia.org/wiki/File:Frauenkirche_and_Neues_Rathaus_Munich_March_2013.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Frauenkirche_and_Neues_Rathaus_Munich_March_2013.JPG · Martin Falbisoner · CC BY-SA 3.0 · resized / WebP"
+  },
+  {
+    "id": "c39",
+    "city": "Hamburg",
+    "country": "Germany",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Hamburg, Germany",
+    "desktop": {
+      "path": "c39-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c39-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "Dietmar Rabich",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamburg,_Landungsbr%C3%BCcken_--_2016_--_3131-7.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hamburg,_Landungsbrücken_--_2016_--_3131-7.jpg · Dietmar Rabich · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c40",
+    "city": "Copenhagen",
+    "country": "Denmark",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Copenhagen, Denmark",
+    "desktop": {
+      "path": "c40-desktop.webp",
+      "width": 1280,
+      "height": 845
+    },
+    "mobile": {
+      "path": "c40-mobile.webp",
+      "width": 768,
+      "height": 507
+    },
+    "author": "Moahim",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_-_Christiansborg_from_the_Marble_Bridge.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "2018_-_Christiansborg_from_the_Marble_Bridge.jpg · Moahim · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c41",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Stockholm, Sweden",
+    "desktop": {
+      "path": "c41-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c41-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "OleNeitzel",
+    "source": "https://commons.wikimedia.org/wiki/File:Munkbroleden_with_Kornhamstorg_at_Gamla_Stan,_Stockholm,_Sweden_01.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "attribution": "Munkbroleden_with_Kornhamstorg_at_Gamla_Stan,_Stockholm,_Sweden_01.jpg · OleNeitzel · CC BY 4.0 · resized / WebP"
+  },
+  {
+    "id": "c42",
+    "city": "Oslo",
+    "country": "Norway",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Oslo, Norway",
+    "desktop": {
+      "path": "c42-desktop.webp",
+      "width": 1280,
+      "height": 800
+    },
+    "mobile": {
+      "path": "c42-mobile.webp",
+      "width": 768,
+      "height": 480
+    },
+    "author": "Orjanarvola",
+    "source": "https://commons.wikimedia.org/wiki/File:Nationaltheatret_evening.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Nationaltheatret_evening.jpg · Orjanarvola · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c43",
+    "city": "Helsinki",
+    "country": "Finland",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Helsinki, Finland",
+    "desktop": {
+      "path": "c43-desktop.webp",
+      "width": 1280,
+      "height": 720
+    },
+    "mobile": {
+      "path": "c43-mobile.webp",
+      "width": 768,
+      "height": 432
+    },
+    "author": "Michal Pise, Michal.Pise",
+    "source": "https://commons.wikimedia.org/wiki/File:Suomenlinna_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Suomenlinna_(cropped).jpg · Michal Pise, Michal.Pise · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c44",
+    "city": "Reykjavík",
+    "country": "Iceland",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Reykjavík, Iceland",
+    "desktop": {
+      "path": "c44-desktop.webp",
+      "width": 1280,
+      "height": 848
+    },
+    "mobile": {
+      "path": "c44-mobile.webp",
+      "width": 768,
+      "height": 509
+    },
+    "author": "Olga Ernst",
+    "source": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk,_view_from_Hallgr%C3%ADmskirkja_(2).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Reykjavík,_view_from_Hallgrímskirkja_(2).jpg · Olga Ernst · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c45",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Lisbon, Portugal",
+    "desktop": {
+      "path": "c45-desktop.webp",
+      "width": 1280,
+      "height": 662
+    },
+    "mobile": {
+      "path": "c45-mobile.webp",
+      "width": 768,
+      "height": 397
+    },
+    "author": "Deensel",
+    "source": "https://commons.wikimedia.org/wiki/File:Lisbon_(36831596786)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Lisbon_(36831596786)_(cropped).jpg · Deensel · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c46",
+    "city": "Porto",
+    "country": "Portugal",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Porto, Portugal",
+    "desktop": {
+      "path": "c46-desktop.webp",
+      "width": 1280,
+      "height": 790
+    },
+    "mobile": {
+      "path": "c46-mobile.webp",
+      "width": 768,
+      "height": 474
+    },
+    "author": "Diego Delso",
+    "source": "https://commons.wikimedia.org/wiki/File:Puente_Don_Luis_I,_Oporto,_Portugal,_2012-05-09,_DD_13.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Puente_Don_Luis_I,_Oporto,_Portugal,_2012-05-09,_DD_13.JPG · Diego Delso · CC BY-SA 3.0 · resized / WebP"
+  },
+  {
+    "id": "c47",
+    "city": "Madrid",
+    "country": "Spain",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Madrid, Spain",
+    "desktop": {
+      "path": "c47-desktop.webp",
+      "width": 1280,
+      "height": 674
+    },
+    "mobile": {
+      "path": "c47-mobile.webp",
+      "width": 768,
+      "height": 404
+    },
+    "author": "Zarateman",
+    "source": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sky_Bar_360%C2%BA_(Hotel_Riu_Plaza_Espa%C3%B1a),_vistas_19.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Madrid_-_Sky_Bar_360º_(Hotel_Riu_Plaza_España),_vistas_19.jpg · Zarateman · CC0 · resized / WebP"
+  },
+  {
+    "id": "c48",
+    "city": "Barcelona",
+    "country": "Spain",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Barcelona, Spain",
+    "desktop": {
+      "path": "c48-desktop.webp",
+      "width": 1280,
+      "height": 598
+    },
+    "mobile": {
+      "path": "c48-mobile.webp",
+      "width": 768,
+      "height": 359
+    },
+    "author": "M McBey",
+    "source": "https://commons.wikimedia.org/wiki/File:Evening_light_over_Barcelona.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Evening_light_over_Barcelona.jpg · M McBey · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c49",
+    "city": "Seville",
+    "country": "Spain",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Seville, Spain",
+    "desktop": {
+      "path": "c49-desktop.webp",
+      "width": 1280,
+      "height": 954
+    },
+    "mobile": {
+      "path": "c49-mobile.webp",
+      "width": 768,
+      "height": 572
+    },
+    "author": "Ingo Mehling",
+    "source": "https://commons.wikimedia.org/wiki/File:Sevilla_Cathedral_-_Southeast.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Sevilla_Cathedral_-_Southeast.jpg · Ingo Mehling · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c50",
+    "city": "Rome",
+    "country": "Italy",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Rome, Italy",
+    "desktop": {
+      "path": "c50-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c50-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "Anil Öztas",
+    "source": "https://commons.wikimedia.org/wiki/File:Rom_(IT),_Kolosseum_--_2024_--_0610.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "attribution": "Rom_(IT),_Kolosseum_--_2024_--_0610.jpg · Anil Öztas · CC BY 4.0 · resized / WebP"
+  },
+  {
+    "id": "c51",
+    "city": "Venice",
+    "country": "Italy",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Venice, Italy",
+    "desktop": {
+      "path": "c51-desktop.webp",
+      "width": 1280,
+      "height": 716
+    },
+    "mobile": {
+      "path": "c51-mobile.webp",
+      "width": 768,
+      "height": 430
+    },
+    "author": "kallerna",
+    "source": "https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Venezia_aerial_view.jpg · kallerna · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c52",
+    "city": "Florence",
+    "country": "Italy",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Florence, Italy",
+    "desktop": {
+      "path": "c52-desktop.webp",
+      "width": 1280,
+      "height": 968
+    },
+    "mobile": {
+      "path": "c52-mobile.webp",
+      "width": 768,
+      "height": 581
+    },
+    "author": "Sailko",
+    "source": "https://commons.wikimedia.org/wiki/File:Firenze,_piazza_san_giovanni_e_piazza_del_duomo_durante_il_lockdown_(2020).jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "Firenze, piazza san giovanni e piazza del duomo durante il lockdown (2020).jpg · Sailko · CC BY 3.0 · resized / WebP"
+  },
+  {
+    "id": "c53",
+    "city": "Milan",
+    "country": "Italy",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Milan, Italy",
+    "desktop": {
+      "path": "c53-desktop.webp",
+      "width": 1280,
+      "height": 962
+    },
+    "mobile": {
+      "path": "c53-mobile.webp",
+      "width": 768,
+      "height": 577
+    },
+    "author": "Jiuguang Wang",
+    "source": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Milan_Cathedral_from_Piazza_del_Duomo.jpg · Jiuguang Wang · CC BY-SA 3.0 · resized / WebP"
+  },
+  {
+    "id": "c54",
+    "city": "Naples",
+    "country": "Italy",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Naples, Italy",
+    "desktop": {
+      "path": "c54-desktop.webp",
+      "width": 1280,
+      "height": 720
+    },
+    "mobile": {
+      "path": "c54-mobile.webp",
+      "width": 768,
+      "height": 432
+    },
+    "author": "Richard Nevell",
+    "source": "https://commons.wikimedia.org/wiki/File:Napoli_-_Maschio_Angioino_-_202209302342_3.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Napoli_-_Maschio_Angioino_-_202209302342_3.jpg · Richard Nevell · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c55",
+    "city": "Prague",
+    "country": "Czechia",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Prague, Czechia",
+    "desktop": {
+      "path": "c55-desktop.webp",
+      "width": 1280,
+      "height": 761
+    },
+    "mobile": {
+      "path": "c55-mobile.webp",
+      "width": 768,
+      "height": 457
+    },
+    "author": "Moyan Brenn from Italy",
+    "source": "https://commons.wikimedia.org/wiki/File:Prague_(6365119737).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Prague_(6365119737).jpg · Moyan Brenn from Italy · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c56",
+    "city": "Vienna",
+    "country": "Austria",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Vienna, Austria",
+    "desktop": {
+      "path": "c56-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c56-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "Kasa Fue",
+    "source": "https://commons.wikimedia.org/wiki/File:Palais_Schwarzenberg_Wien_Sept_2020_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Palais_Schwarzenberg_Wien_Sept_2020_1.jpg · Kasa Fue · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c57",
+    "city": "Budapest",
+    "country": "Hungary",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Budapest, Hungary",
+    "desktop": {
+      "path": "c57-desktop.webp",
+      "width": 1280,
+      "height": 662
+    },
+    "mobile": {
+      "path": "c57-mobile.webp",
+      "width": 768,
+      "height": 397
+    },
+    "author": "Visions of Domino",
+    "source": "https://commons.wikimedia.org/wiki/File:View_from_Gell%C3%A9rt_Hill_to_the_Danube,_Hungary_-_Budapest_(28493220635).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "View_from_Gellért_Hill_to_the_Danube,_Hungary_-_Budapest_(28493220635).jpg · Visions of Domino · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c58",
+    "city": "Kraków",
+    "country": "Poland",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Kraków, Poland",
+    "desktop": {
+      "path": "c58-desktop.webp",
+      "width": 1280,
+      "height": 629
+    },
+    "mobile": {
+      "path": "c58-mobile.webp",
+      "width": 768,
+      "height": 377
+    },
+    "author": "Andrzej Otrębski",
+    "source": "https://commons.wikimedia.org/wiki/File:Krakow_Rynek_Glowny_panorama_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Krakow_Rynek_Glowny_panorama_2.jpg · Andrzej Otrębski · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c59",
+    "city": "Zürich",
+    "country": "Switzerland",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Zürich, Switzerland",
+    "desktop": {
+      "path": "c59-desktop.webp",
+      "width": 1024,
+      "height": 683
+    },
+    "mobile": {
+      "path": "c59-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "Andyindia",
+    "source": "https://commons.wikimedia.org/wiki/File:Zurich_in_night1.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Zurich in night1.jpg · Andyindia · CC BY-SA 3.0 · resized / WebP"
+  },
+  {
+    "id": "c60",
+    "city": "Athens",
+    "country": "Greece",
+    "collection": "Europe",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Athens, Greece",
+    "desktop": {
+      "path": "c60-desktop.webp",
+      "width": 1280,
+      "height": 720
+    },
+    "mobile": {
+      "path": "c60-mobile.webp",
+      "width": 768,
+      "height": 432
+    },
+    "author": "Andrew Parlette",
+    "source": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_at_Daybreak.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "attribution": "Athens_Acropolis_at_Daybreak.jpg · Andrew Parlette · CC BY 4.0 · resized / WebP"
+  },
+  {
+    "id": "c61",
+    "city": "Toronto",
+    "country": "Canada",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Toronto, Canada",
+    "desktop": {
+      "path": "c61-desktop.webp",
+      "width": 1280,
+      "height": 768
+    },
+    "mobile": {
+      "path": "c61-mobile.webp",
+      "width": 768,
+      "height": 461
+    },
+    "author": "Dillan Payne",
+    "source": "https://commons.wikimedia.org/wiki/File:Toronto_Skyline_from_Snake_Island,_September_11_2026_(01).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Toronto_Skyline_from_Snake_Island,_September_11_2026_(01).jpg · Dillan Payne · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c62",
+    "city": "Vancouver",
+    "country": "Canada",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Vancouver, Canada",
+    "desktop": {
+      "path": "c62-desktop.webp",
+      "width": 1280,
+      "height": 768
+    },
+    "mobile": {
+      "path": "c62-mobile.webp",
+      "width": 768,
+      "height": 461
+    },
+    "author": "Quintin Soloviev",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vancouver,_Canada.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "attribution": "Skyline_of_Vancouver,_Canada.jpg · Quintin Soloviev · CC BY 4.0 · resized / WebP"
+  },
+  {
+    "id": "c63",
+    "city": "Montreal",
+    "country": "Canada",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Montreal, Canada",
+    "desktop": {
+      "path": "c63-desktop.webp",
+      "width": 1280,
+      "height": 768
+    },
+    "mobile": {
+      "path": "c63-mobile.webp",
+      "width": 768,
+      "height": 461
+    },
+    "author": "Quintin Soloviev",
+    "source": "https://commons.wikimedia.org/wiki/File:Montreal,_Quebec_skyline.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "attribution": "Montreal,_Quebec_skyline.jpg · Quintin Soloviev · CC BY 4.0 · resized / WebP"
+  },
+  {
+    "id": "c64",
+    "city": "Québec City",
+    "country": "Canada",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Québec City, Canada",
+    "desktop": {
+      "path": "c64-desktop.webp",
+      "width": 1280,
+      "height": 870
+    },
+    "mobile": {
+      "path": "c64-mobile.webp",
+      "width": 768,
+      "height": 522
+    },
+    "author": "Hayden Soloviev",
+    "source": "https://commons.wikimedia.org/wiki/File:Quebec_City_in_September_2026.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "attribution": "Quebec_City_in_September_2026.jpg · Hayden Soloviev · CC BY 4.0 · resized / WebP"
+  },
+  {
+    "id": "c65",
+    "city": "Ottawa",
+    "country": "Canada",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Ottawa, Canada",
+    "desktop": {
+      "path": "c65-desktop.webp",
+      "width": 1153,
+      "height": 863
+    },
+    "mobile": {
+      "path": "c65-mobile.webp",
+      "width": 768,
+      "height": 575
+    },
+    "author": "No machine-readable author provided. Arctic.gnome assumed (based on copyright claims).",
+    "source": "https://commons.wikimedia.org/wiki/File:Parliament-Ottawa.jpg",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "attribution": "Parliament-Ottawa.jpg · No machine-readable author provided. Arctic.gnome assumed (based on copyright claims). · CC BY 2.5 · resized / WebP"
+  },
+  {
+    "id": "c66",
+    "city": "Calgary",
+    "country": "Canada",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Calgary, Canada",
+    "desktop": {
+      "path": "c66-desktop.webp",
+      "width": 1200,
+      "height": 577
+    },
+    "mobile": {
+      "path": "c66-mobile.webp",
+      "width": 768,
+      "height": 369
+    },
+    "author": "AceYYC",
+    "source": "https://commons.wikimedia.org/wiki/File:Downtown_Calgary_2020-4.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Downtown_Calgary_2020-4.jpg · AceYYC · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c67",
+    "city": "New York City",
+    "country": "United States",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "New York City, United States",
+    "desktop": {
+      "path": "c67-desktop.webp",
+      "width": 1280,
+      "height": 720
+    },
+    "mobile": {
+      "path": "c67-mobile.webp",
+      "width": 768,
+      "height": 432
+    },
+    "author": "Dllu",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg · Dllu · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c68",
+    "city": "Chicago",
+    "country": "United States",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Chicago, United States",
+    "desktop": {
+      "path": "c68-desktop.webp",
+      "width": 1280,
+      "height": 905
+    },
+    "mobile": {
+      "path": "c68-mobile.webp",
+      "width": 768,
+      "height": 543
+    },
+    "author": "File:Chicago River ferry.jpg: John Picken derivative work: Georgfotoart",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicago_River_ferry_b.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Chicago_River_ferry_b.jpg · File:Chicago River ferry.jpg: John Picken derivative work: Georgfotoart · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c69",
+    "city": "San Francisco",
+    "country": "United States",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "San Francisco, United States",
+    "desktop": {
+      "path": "c69-desktop.webp",
+      "width": 1280,
+      "height": 800
+    },
+    "mobile": {
+      "path": "c69-mobile.webp",
+      "width": 768,
+      "height": 480
+    },
+    "author": "Frank Schulenburg",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Golden_Gate_Bridge_as_seen_from_Battery_East.jpg · Frank Schulenburg · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c70",
+    "city": "Los Angeles",
+    "country": "United States",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Los Angeles, United States",
+    "desktop": {
+      "path": "c70-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c70-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "Gnaphron",
+    "source": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_(8485145044).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Hollywood_sign_(8485145044).jpg · Gnaphron · CC BY-SA 2.0 · resized / WebP"
+  },
+  {
+    "id": "c71",
+    "city": "Seattle",
+    "country": "United States",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Seattle, United States",
+    "desktop": {
+      "path": "c71-desktop.webp",
+      "width": 1280,
+      "height": 800
+    },
+    "mobile": {
+      "path": "c71-mobile.webp",
+      "width": 768,
+      "height": 480
+    },
+    "author": "Jeffery Hayes",
+    "source": "https://commons.wikimedia.org/wiki/File:Seattle_Center_as_night_falls.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Seattle_Center_as_night_falls.jpg · Jeffery Hayes · CC BY-SA 3.0 · resized / WebP"
+  },
+  {
+    "id": "c72",
+    "city": "Boston",
+    "country": "United States",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Boston, United States",
+    "desktop": {
+      "path": "c72-desktop.webp",
+      "width": 1280,
+      "height": 800
+    },
+    "mobile": {
+      "path": "c72-mobile.webp",
+      "width": 768,
+      "height": 480
+    },
+    "author": "Ajay Suresh from New York, NY, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Boston_-Massachusetts_State_House_(48718911666).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Boston_-Massachusetts_State_House_(48718911666).jpg · Ajay Suresh from New York, NY, USA · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c73",
+    "city": "Miami",
+    "country": "United States",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Miami, United States",
+    "desktop": {
+      "path": "c73-desktop.webp",
+      "width": 1280,
+      "height": 920
+    },
+    "mobile": {
+      "path": "c73-mobile.webp",
+      "width": 768,
+      "height": 552
+    },
+    "author": "Sharon Hahn Darlin",
+    "source": "https://commons.wikimedia.org/wiki/File:Little_Havana,_Miami,_Florida_2021_-_Welcome.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Little_Havana,_Miami,_Florida_2021_-_Welcome.jpg · Sharon Hahn Darlin · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c74",
+    "city": "Washington, D.C.",
+    "country": "United States",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Washington, D.C., United States",
+    "desktop": {
+      "path": "c74-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c74-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "Mariordo (Mario Roberto Durán Ortiz)",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_National_Mall_12_2014_DC_711.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Aerial view National Mall 12 2014 DC 711.JPG · Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c75",
+    "city": "New Orleans",
+    "country": "United States",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "New Orleans, United States",
+    "desktop": {
+      "path": "c75-desktop.webp",
+      "width": 1280,
+      "height": 970
+    },
+    "mobile": {
+      "path": "c75-mobile.webp",
+      "width": 768,
+      "height": 582
+    },
+    "author": "George Bannister",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_(cropped).jpg · George Bannister · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c76",
+    "city": "Mexico City",
+    "country": "Mexico",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Mexico City, Mexico",
+    "desktop": {
+      "path": "c76-desktop.webp",
+      "width": 1280,
+      "height": 671
+    },
+    "mobile": {
+      "path": "c76-mobile.webp",
+      "width": 768,
+      "height": 403
+    },
+    "author": "Gobierno CDMX",
+    "source": "https://commons.wikimedia.org/wiki/File:Sobrevuelos_CDMX_HJ2A4913_(25514321687)_(cropped).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Sobrevuelos_CDMX_HJ2A4913_(25514321687)_(cropped).jpg · Gobierno CDMX · CC0 · resized / WebP"
+  },
+  {
+    "id": "c77",
+    "city": "Guadalajara",
+    "country": "Mexico",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Guadalajara, Mexico",
+    "desktop": {
+      "path": "c77-desktop.webp",
+      "width": 1280,
+      "height": 667
+    },
+    "mobile": {
+      "path": "c77-mobile.webp",
+      "width": 768,
+      "height": 400
+    },
+    "author": "Isacdaavid",
+    "source": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_Guadalajara_desde_edificio_Bansi_hacia_norte_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Panorámica_Guadalajara_desde_edificio_Bansi_hacia_norte_(cropped).jpg · Isacdaavid · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c78",
+    "city": "Havana",
+    "country": "Cuba",
+    "collection": "North America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Havana, Cuba",
+    "desktop": {
+      "path": "c78-desktop.webp",
+      "width": 1280,
+      "height": 720
+    },
+    "mobile": {
+      "path": "c78-mobile.webp",
+      "width": 768,
+      "height": 432
+    },
+    "author": "RenaatPeeters",
+    "source": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "DJI_0197_crp_wiki.jpg · RenaatPeeters · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c79",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "collection": "South America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Rio de Janeiro, Brazil",
+    "desktop": {
+      "path": "c79-desktop.webp",
+      "width": 1280,
+      "height": 684
+    },
+    "mobile": {
+      "path": "c79-mobile.webp",
+      "width": 768,
+      "height": 410
+    },
+    "author": "Rafael Rabello de Barros",
+    "source": "https://commons.wikimedia.org/wiki/File:Cidade_Maravilhosa.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Cidade_Maravilhosa.jpg · Rafael Rabello de Barros · CC BY-SA 3.0 · resized / WebP"
+  },
+  {
+    "id": "c80",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "collection": "South America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "São Paulo, Brazil",
+    "desktop": {
+      "path": "c80-desktop.webp",
+      "width": 1280,
+      "height": 720
+    },
+    "mobile": {
+      "path": "c80-mobile.webp",
+      "width": 768,
+      "height": 432
+    },
+    "author": "ProtoplasmaKid",
+    "source": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Vista_aérea_de_la_Avenida_Paulista_de_São_Paulo_02.jpg · ProtoplasmaKid · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c81",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "collection": "South America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Buenos Aires, Argentina",
+    "desktop": {
+      "path": "c81-desktop.webp",
+      "width": 1280,
+      "height": 523
+    },
+    "mobile": {
+      "path": "c81-mobile.webp",
+      "width": 768,
+      "height": 314
+    },
+    "author": "Deensel",
+    "source": "https://commons.wikimedia.org/wiki/File:Puerto_Madero,_Buenos_Aires_(40689219792)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Puerto_Madero,_Buenos_Aires_(40689219792)_(cropped).jpg · Deensel · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c82",
+    "city": "Santiago",
+    "country": "Chile",
+    "collection": "South America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Santiago, Chile",
+    "desktop": {
+      "path": "c82-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c82-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "Miguel hernandez",
+    "source": "https://commons.wikimedia.org/wiki/File:Palacio_de_La_Moneda_-_miguelreflex.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Palacio_de_La_Moneda_-_miguelreflex.jpg · Miguel hernandez · CC BY-SA 2.0 · resized / WebP"
+  },
+  {
+    "id": "c83",
+    "city": "Valparaíso",
+    "country": "Chile",
+    "collection": "South America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Valparaíso, Chile",
+    "desktop": {
+      "path": "c83-desktop.webp",
+      "width": 1000,
+      "height": 638
+    },
+    "mobile": {
+      "path": "c83-mobile.webp",
+      "width": 768,
+      "height": 490
+    },
+    "author": "Julia Sumangil",
+    "source": "https://commons.wikimedia.org/wiki/File:Historic_Quarter_of_the_Seaport_City_of_Valpara%C3%ADso_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Historic_Quarter_of_the_Seaport_City_of_Valparaíso_04.jpg · Julia Sumangil · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c84",
+    "city": "Lima",
+    "country": "Peru",
+    "collection": "South America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Lima, Peru",
+    "desktop": {
+      "path": "c84-desktop.webp",
+      "width": 1280,
+      "height": 865
+    },
+    "mobile": {
+      "path": "c84-mobile.webp",
+      "width": 768,
+      "height": 519
+    },
+    "author": "David Felipe Ruiz Hoyos",
+    "source": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Basílica_Catedral_Metropolitana_de_Lima_(cropped).jpg · David Felipe Ruiz Hoyos · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c85",
+    "city": "Cusco",
+    "country": "Peru",
+    "collection": "South America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Cusco, Peru",
+    "desktop": {
+      "path": "c85-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c85-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "tomscoffin",
+    "source": "https://commons.wikimedia.org/wiki/File:Vista_Calle_Suecia.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Vista_Calle_Suecia.jpg · tomscoffin · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c86",
+    "city": "Cartagena",
+    "country": "Colombia",
+    "collection": "South America",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Cartagena, Colombia",
+    "desktop": {
+      "path": "c86-desktop.webp",
+      "width": 1280,
+      "height": 960
+    },
+    "mobile": {
+      "path": "c86-mobile.webp",
+      "width": 768,
+      "height": 576
+    },
+    "author": "Sgonzalezb",
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_Naval_del_Caribe.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Museo_Naval_del_Caribe.JPG · Sgonzalezb · CC BY-SA 3.0 · resized / WebP"
+  },
+  {
+    "id": "c87",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "collection": "Africa",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Cape Town, South Africa",
+    "desktop": {
+      "path": "c87-desktop.webp",
+      "width": 1280,
+      "height": 740
+    },
+    "mobile": {
+      "path": "c87-mobile.webp",
+      "width": 768,
+      "height": 444
+    },
+    "author": "Der Berzerker from Washington, DC, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Camps_bay_(53460319478)_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Camps_bay_(53460319478)_(cropped).jpg · Der Berzerker from Washington, DC, USA · CC BY-SA 2.0 · resized / WebP"
+  },
+  {
+    "id": "c88",
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "collection": "Africa",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Johannesburg, South Africa",
+    "desktop": {
+      "path": "c88-desktop.webp",
+      "width": 1280,
+      "height": 500
+    },
+    "mobile": {
+      "path": "c88-mobile.webp",
+      "width": 768,
+      "height": 300
+    },
+    "author": "Mark Hillary",
+    "source": "https://commons.wikimedia.org/wiki/File:Johannesburg_skyline_2017.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Johannesburg_skyline_2017.jpg · Mark Hillary · CC BY 2.0 · resized / WebP"
+  },
+  {
+    "id": "c89",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "collection": "Africa",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Marrakech, Morocco",
+    "desktop": {
+      "path": "c89-desktop.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "mobile": {
+      "path": "c89-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "Boris Macek",
+    "source": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Djemaa_el_Fna.jpg · Boris Macek · CC BY-SA 3.0 · resized / WebP"
+  },
+  {
+    "id": "c90",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "collection": "Africa",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Casablanca, Morocco",
+    "desktop": {
+      "path": "c90-desktop.webp",
+      "width": 1280,
+      "height": 595
+    },
+    "mobile": {
+      "path": "c90-mobile.webp",
+      "width": 768,
+      "height": 357
+    },
+    "author": "Chah.salah",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_finance_city_6_(cropped).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Casa_finance_city_6_(cropped).jpg · Chah.salah · CC0 · resized / WebP"
+  },
+  {
+    "id": "c91",
+    "city": "Cairo",
+    "country": "Egypt",
+    "collection": "Africa",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Cairo, Egypt",
+    "desktop": {
+      "path": "c91-desktop.webp",
+      "width": 1280,
+      "height": 618
+    },
+    "mobile": {
+      "path": "c91-mobile.webp",
+      "width": 768,
+      "height": 371
+    },
+    "author": "Wael El Sisi",
+    "source": "https://commons.wikimedia.org/wiki/File:Cairo_From_Tower_(cropped).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Cairo_From_Tower_(cropped).jpg · Wael El Sisi · CC BY-SA 3.0 · resized / WebP"
+  },
+  {
+    "id": "c92",
+    "city": "Alexandria",
+    "country": "Egypt",
+    "collection": "Africa",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Alexandria, Egypt",
+    "desktop": {
+      "path": "c92-desktop.webp",
+      "width": 1280,
+      "height": 598
+    },
+    "mobile": {
+      "path": "c92-mobile.webp",
+      "width": 768,
+      "height": 359
+    },
+    "author": "TheEgyptian",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Stefano_Grand_Plaza.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "San_Stefano_Grand_Plaza.JPG · TheEgyptian · CC BY-SA 3.0 · resized / WebP"
+  },
+  {
+    "id": "c93",
+    "city": "Tunis",
+    "country": "Tunisia",
+    "collection": "Africa",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Tunis, Tunisia",
+    "desktop": {
+      "path": "c93-desktop.webp",
+      "width": 1280,
+      "height": 960
+    },
+    "mobile": {
+      "path": "c93-mobile.webp",
+      "width": 768,
+      "height": 576
+    },
+    "author": "Dacoslett",
+    "source": "https://commons.wikimedia.org/wiki/File:TunisAveHabibBourguiba.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "TunisAveHabibBourguiba.jpg · Dacoslett · CC0 · resized / WebP"
+  },
+  {
+    "id": "c94",
+    "city": "Nairobi",
+    "country": "Kenya",
+    "collection": "Africa",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Nairobi, Kenya",
+    "desktop": {
+      "path": "c94-desktop.webp",
+      "width": 1280,
+      "height": 854
+    },
+    "mobile": {
+      "path": "c94-mobile.webp",
+      "width": 768,
+      "height": 512
+    },
+    "author": "Daniel Case",
+    "source": "https://commons.wikimedia.org/wiki/File:Nairobi_skyline_from_Gem_Hotel.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Nairobi_skyline_from_Gem_Hotel.jpg · Daniel Case · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c95",
+    "city": "Sydney",
+    "country": "Australia",
+    "collection": "Oceania",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Sydney, Australia",
+    "desktop": {
+      "path": "c95-desktop.webp",
+      "width": 1280,
+      "height": 640
+    },
+    "mobile": {
+      "path": "c95-mobile.webp",
+      "width": 768,
+      "height": 384
+    },
+    "author": "Benh LIEU SONG (Flickr)",
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Harbour_Bridge_Dusk_(2)_2019-06-21.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Sydney_Opera_House_and_Harbour_Bridge_Dusk_(2)_2019-06-21.jpg · Benh LIEU SONG (Flickr) · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c96",
+    "city": "Melbourne",
+    "country": "Australia",
+    "collection": "Oceania",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Melbourne, Australia",
+    "desktop": {
+      "path": "c96-desktop.webp",
+      "width": 1280,
+      "height": 909
+    },
+    "mobile": {
+      "path": "c96-mobile.webp",
+      "width": 768,
+      "height": 545
+    },
+    "author": "Melbpal",
+    "source": "https://commons.wikimedia.org/wiki/File:Melbourne_skyline_sor.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Melbourne_skyline_sor.jpg · Melbpal · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c97",
+    "city": "Brisbane",
+    "country": "Australia",
+    "collection": "Oceania",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Brisbane, Australia",
+    "desktop": {
+      "path": "c97-desktop.webp",
+      "width": 1280,
+      "height": 621
+    },
+    "mobile": {
+      "path": "c97-mobile.webp",
+      "width": 768,
+      "height": 373
+    },
+    "author": "Chris Olszewski",
+    "source": "https://commons.wikimedia.org/wiki/File:Brisbane_CBD_seen_from_Kangaroo_Point,_2024,_01_(2).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Brisbane_CBD_seen_from_Kangaroo_Point,_2024,_01_(2).jpg · Chris Olszewski · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c98",
+    "city": "Perth",
+    "country": "Australia",
+    "collection": "Oceania",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Perth, Australia",
+    "desktop": {
+      "path": "c98-desktop.webp",
+      "width": 1280,
+      "height": 691
+    },
+    "mobile": {
+      "path": "c98-mobile.webp",
+      "width": 768,
+      "height": 415
+    },
+    "author": "File:Perth CBD skyline from State War Memorial Lookout, 2023, 04.jpg: Kgbo derivative work: Georgfotoart",
+    "source": "https://commons.wikimedia.org/wiki/File:Perth_CBD_skyline_from_State_War_Memorial_Lookout,_2023,_04_b.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Perth_CBD_skyline_from_State_War_Memorial_Lookout,_2023,_04_b.jpg · File:Perth CBD skyline from State War Memorial Lookout, 2023, 04.jpg: Kgbo derivative work: Georgfotoart · CC BY-SA 4.0 · resized / WebP"
+  },
+  {
+    "id": "c99",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "collection": "Oceania",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Auckland, New Zealand",
+    "desktop": {
+      "path": "c99-desktop.webp",
+      "width": 1280,
+      "height": 695
+    },
+    "mobile": {
+      "path": "c99-mobile.webp",
+      "width": 768,
+      "height": 417
+    },
+    "author": "elpinto007",
+    "source": "https://commons.wikimedia.org/wiki/File:Auckland_skyline_-_May_2024_(2).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Auckland_skyline_-_May_2024_(2).jpg · elpinto007 · CC BY-SA 2.0 · resized / WebP"
+  },
+  {
+    "id": "c100",
+    "city": "Wellington",
+    "country": "New Zealand",
+    "collection": "Oceania",
+    "assetReady": true,
+    "focalPoint": "50% 50%",
+    "alt": "Wellington, New Zealand",
+    "desktop": {
+      "path": "c100-desktop.webp",
+      "width": 1280,
+      "height": 993
+    },
+    "mobile": {
+      "path": "c100-mobile.webp",
+      "width": 768,
+      "height": 596
+    },
+    "author": "russellstreet",
+    "source": "https://commons.wikimedia.org/wiki/File:Seddon_Statue_in_Parliament_Grounds.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Seddon_Statue_in_Parliament_Grounds.jpg · russellstreet · CC BY-SA 2.0 · resized / WebP"
+  }
+]

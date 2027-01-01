@@ -1,0 +1,91 @@
+import { test, expect, type Page } from "@playwright/test";
+import { solve } from "../packages/engine/src/index";
+const hit = (p: Page, text: string) =>
+  p.getByRole("button", { name: text, exact: true }).click();
+async function solveBoard(p: Page) {
+  await p.locator(".cell").first().waitFor();
+  const puzzle = await p.evaluate(() => {
+    const val = (name: string) =>
+      JSON.parse(localStorage.getItem("cat1:" + name) || "null");
+    return location.hash
+      ? val("peer-" + location.hash.split("/").pop()).puzzle
+      : val("resume").p;
+  });
+  for (const i of solve(puzzle).solutions[0])
+    if (!puzzle.clues.includes(i))
+      await p.locator('[data-cell="' + i + '"]').press("Enter");
+  await hit(p, "Nộp bài");
+}
+test("solo", async ({ page: p }) => {
+  await p.goto("./");
+  await p.locator(".menu").waitFor();
+  for (const width of [1280, 320, 390]) {
+    await p.setViewportSize({ width, height: 820 });
+    expect(await p.evaluate(() => document.documentElement.scrollWidth)).toBe(
+      width,
+    );
+    await p.screenshot({ path: "test-results/home-" + width + ".png" });
+  }
+  await p.locator(".m1").click();
+  await hit(p, "Chơi màn 1");
+  const cell = p.locator(".cell:not(.fixed)").first();
+  await cell.click();
+  await expect(cell).toHaveText("×");
+  await cell.dblclick();
+  await expect(cell).toHaveText("🐱");
+  await p.getByTitle("Đặt lại").click();
+  const city = await p.locator(".city").innerText();
+  await p.reload();
+  await p.locator(".continue").click();
+  await solveBoard(p);
+  await expect(p.locator(".won")).toBeVisible();
+  expect(await p.locator(".city").innerText()).toBe(city);
+  await expect(p.locator(".fireworks")).toHaveCount(0, { timeout: 6500 });
+  for (const i of [2, 3, 4]) {
+    await hit(p, "Trang chủ").catch(() => p.locator(".brand").click());
+    await p.locator(".m" + i).click();
+    await hit(p, "Bắt đầu");
+    await solveBoard(p);
+    await expect(p.locator(".won")).toBeVisible();
+  }
+});
+test("private room", async ({ browser }) => {
+  const a = await browser.newPage(),
+    b = await browser.newPage(),
+    c = await browser.newPage();
+  for (const p of [a, b, c]) {
+    p.on("pageerror", (e) => console.log("ERR", e.message));
+    p.on("console", (m) => {
+      if (m.type() === "error") console.log(m.text().slice(0, 200));
+    });
+  }
+  await a.goto("./");
+  await a.locator(".m0").click();
+  await a.getByPlaceholder("Tên của bạn").fill("Minh");
+  await hit(a, "Tạo phòng riêng");
+  await a.locator(".code").waitFor({ timeout: 24000 });
+  console.log("room created");
+  for (const p of [b, c]) {
+    await p.goto(a.url());
+    await p.getByPlaceholder("Tên của bạn").fill(p === b ? "Vy" : "An");
+    await hit(p, "Vào phòng");
+    if (p === b) await p.locator(".code").waitFor({ timeout: 24000 });
+    else
+      await expect(p.locator("aside")).toContainText(/đủ|đầy/, {
+        timeout: 16000,
+      });
+  }
+  await hit(a, "Sẵn sàng");
+  await hit(b, "Sẵn sàng");
+  await hit(a, "Bắt đầu");
+  await b.locator(".grid").waitFor();
+  await hit(b, "Nộp bài");
+  await expect(b.locator("aside")).toBeVisible();
+  await solveBoard(a);
+  await expect(b.locator("h2")).toHaveText("Bạn thua");
+  await expect(a.locator("h2")).toHaveText("Bạn thắng!");
+  await hit(a, "Đấu lại");
+  await hit(b, "Đấu lại");
+  await expect(a.locator(".code")).toBeVisible();
+  for (const p of [a, b, c]) await p.close();
+});
