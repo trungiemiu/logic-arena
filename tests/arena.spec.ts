@@ -32,7 +32,7 @@ test("solo", async ({ page: p }) => {
   await cell.click();
   await expect(cell).toHaveText("×");
   await cell.dblclick();
-  await expect(cell).toHaveText("🐱");
+  await expect(cell).toHaveText("🐧");
   await p.getByTitle("Đặt lại").click();
   const city = await p.locator(".city").innerText();
   await p.reload();
@@ -99,12 +99,26 @@ test("Logic Arena · skin and illustrated rules", async ({ page: p }) => {
   await p.setViewportSize({ width: 320, height: 760 });
   await p.goto("./");
   await expect(p).toHaveTitle("Logic Arena");
+  const avatar = p.locator(".avatar");
+  const picker = p.locator("#skin-picker");
+  await expect(avatar).toHaveText("🐧");
+  await expect(picker).toBeHidden();
+  await avatar.click();
+  await expect(picker).toBeVisible();
+  await p.screenshot({ path: "test-results/picker.png" });
+  await p.keyboard.press("Escape");
+  await expect(picker).toBeHidden();
+  await avatar.click();
   await hit(p, "Mặt trăng");
+  await expect(picker).toBeHidden();
   await p.reload();
+  await expect(avatar).toHaveText("🌙");
+  await avatar.click();
   await expect(p.getByRole("button", { name: "Mặt trăng" })).toHaveAttribute(
     "aria-pressed",
     "true",
   );
+  await hit(p, "Đóng");
   await p.getByTitle("Luật chơi").click();
   await expect(p.locator("dialog .sample")).toHaveCount(4);
   await expect(p.locator(".sample").first()).toHaveText("🌙🌙🌙🌙");

@@ -43,7 +43,7 @@ const sizes = [5, 6, 7, 8, 9, 10, 11, 12],
   bases = [0, 700, 1800, 2900, 3700];
 const initial = { size: 6, difficulty: "Easy", help: true } as Settings;
 const prefs = {
-  skin: "🐱",
+  skin: "🐧",
   sound: true,
   background: true,
   reveal: true,
@@ -363,14 +363,16 @@ function App({ cities, homeCity }: { cities: City[]; homeCity: string }) {
       </label>
     </div>
   );
+  const picker = useRef<HTMLDivElement>(null);
   const skins = (
     <div className="skins" role="group" aria-label="Chọn biểu tượng">
-      {["🐱", "🐶", "🐰", "🦊", "🐼", "❤️", "⭐", "🌙", "🌸", "🌍"].map(
+      {["🐧", "🐱", "🐶", "🐰", "🦊", "🐼", "❤️", "⭐", "🌙", "🌸", "🌍"].map(
         (x, i) => (
           <button
             key={x}
             aria-label={
               [
+                "Chim cánh cụt",
                 "Mèo",
                 "Chó",
                 "Thỏ",
@@ -384,7 +386,10 @@ function App({ cities, homeCity }: { cities: City[]; homeCity: string }) {
               ][i]
             }
             aria-pressed={x === options.skin}
-            onClick={() => change({ skin: x })}
+            onClick={() => {
+              change({ skin: x });
+              picker.current?.hidePopover();
+            }}
           >
             {x}
           </button>
@@ -475,15 +480,36 @@ function App({ cities, homeCity }: { cities: City[]; homeCity: string }) {
                 <em>Arena</em>
                 <span>✦</span>
               </h1>
-              <div className="choose">
-                <b>Chọn biểu tượng để đặt vào ô</b>
-                {skins}
-              </div>
             </div>
             <section className="card menu">
               <div className="row">
                 <h2>Chọn chế độ</h2>
-                <span className="avatar">{options.skin}</span>
+                <button
+                  className="avatar"
+                  aria-label="Chọn biểu tượng"
+                  title="Chọn biểu tượng"
+                  popoverTarget="skin-picker"
+                >
+                  {options.skin}
+                </button>
+                <div
+                  ref={picker}
+                  id="skin-picker"
+                  className="choose"
+                  popover="auto"
+                >
+                  <div className="row">
+                    <b>Chọn biểu tượng</b>
+                    <button
+                      aria-label="Đóng"
+                      popoverTarget="skin-picker"
+                      popoverTargetAction="hide"
+                    >
+                      ×
+                    </button>
+                  </div>
+                  {skins}
+                </div>
               </div>
               {resume && (!resume.date || resume.date === day()) && (
                 <button className="continue" onClick={() => begin(resume)}>
