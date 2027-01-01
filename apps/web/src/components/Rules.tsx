@@ -109,7 +109,7 @@ export function Rules({
           định. Trong Beginner, chạm một lần hoặc nhấn Space để đánh dấu ×.
         </p>
         <small>
-          Đấu 1v1 dùng cùng một đề. Người nộp đúng trước được 1 điểm.
+          Đấu 1v1 dùng cùng một đề. Ai bấm <strong>Kiểm tra</strong> với đáp án đúng trước sẽ được 1 điểm.
         </small>
         <button
           className="primary wide"

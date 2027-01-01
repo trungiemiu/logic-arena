@@ -271,7 +271,7 @@ export function GameBoard({
             submit(cats, ms);
           }}
         >
-          Nộp bài
+          Kiểm tra
         </button>
       </div>
     </section>

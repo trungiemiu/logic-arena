@@ -8,7 +8,7 @@ Mỗi ván mới chọn một ảnh từ bộ 100 thành phố theo lượt xáo
 
 1. Chọn **Đấu 1v1**, nhập biệt danh, đặt kích thước và độ khó, bấm **Tạo phòng riêng**.
 2. Bấm mã phòng để chép link và gửi riêng cho bạn. Bạn chơi có thể nhập mã 6 ký tự trực tiếp.
-3. Cả hai bấm **Sẵn sàng**. Chủ phòng bấm **Bắt đầu**. Mỗi người tự giải trên bảng riêng, người nộp đúng trước nhận một điểm.
+3. Cả hai bấm **Sẵn sàng**. Chủ phòng bấm **Bắt đầu**. Mỗi người tự giải trên bảng riêng. Ai bấm **Kiểm tra** với đáp án đúng trước sẽ được 1 điểm.
 4. Cả hai chọn **Đấu lại** để trở về phòng chờ. Phòng hết hạn sau 2 giờ.
 
 Bản Pages mặc định dùng WebRTC qua PeerJS Cloud để tìm nhau. Chủ phòng xử lý lượt nộp và tính điểm. Giữ tab chủ phòng mở. Người có mã có thể vào ghế trống, vì vậy chỉ gửi cho người được mời. Trình duyệt trao đổi thông tin kết nối mạng khi thiết lập WebRTC. Không dùng cho thi đấu có giải thưởng. Một số mạng chặn kết nối trực tiếp. Khi tải lại, dùng cùng trình duyệt và link mời để kết nối lại. Không gửi từng thao tác cho đối phương.

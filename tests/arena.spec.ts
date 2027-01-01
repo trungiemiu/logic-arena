@@ -14,7 +14,7 @@ async function solveBoard(p: Page) {
   for (const i of solve(puzzle).solutions[0])
     if (!puzzle.clues.includes(i))
       await p.locator('[data-cell="' + i + '"]').press("Enter");
-  await hit(p, "Nộp bài");
+  await hit(p, "Kiểm tra");
 }
 test("solo", async ({ page: p }) => {
   await p.goto("./");
@@ -87,7 +87,7 @@ test("private room", async ({ browser }) => {
   await hit(b, "Vào phòng");
   await b.locator(".grid").waitFor({ timeout: 20000 });
   expect(await b.locator(".city").innerText()).toBe(city);
-  await hit(b, "Nộp bài");
+  await hit(b, "Kiểm tra");
   await expect(b.locator("aside")).toBeVisible();
   await solveBoard(a);
   await expect(b.locator("h2")).toHaveText("Bạn thua");
