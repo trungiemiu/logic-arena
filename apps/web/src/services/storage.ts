@@ -1,23 +1,39 @@
+let prefix = "cat1:";
+let listener: ((key: string) => void) | undefined;
+export function useAccount(uid: string, notify?: (key: string) => void) {
+  prefix = uid ? "arenaUser:" + uid + ":" : "cat1:";
+  memory.clear();
+  listener = notify;
+}
+export function clearProgress() {
+  Object.keys(localStorage)
+    .filter((k) => k.startsWith(prefix))
+    .forEach((k) => localStorage.removeItem(k));
+  memory.clear();
+}
 const memory = new Map<string, string>();
 export function read<T>(key: string, fallback: T): T {
   try {
     return (
       JSON.parse(
-        memory.get(key) ?? localStorage.getItem("cat1:" + key) ?? "null",
+        memory.get(key) ?? localStorage.getItem(prefix + key) ?? "null",
       ) ?? fallback
     );
   } catch {
-    return fallback;
+    return JSON.parse(memory.get(key) ?? "null") ?? fallback;
   }
 }
 export function save(key: string, value: unknown) {
   const raw = JSON.stringify(value);
   memory.set(key, raw);
   try {
-    localStorage.setItem("cat1:" + key, raw);
+    localStorage.setItem(prefix + key, raw);
+    memory.delete(key);
   } catch {
-    /* session only */
+    if (typeof window !== "undefined")
+      window.dispatchEvent(new Event("arena-storage-full"));
   }
+  listener?.(key);
 }
 export const clock = (ms: number) =>
   [Math.floor(ms / 60000), Math.floor(ms / 1000) % 60]

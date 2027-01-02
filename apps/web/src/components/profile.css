@@ -1,0 +1,275 @@
+.profile {
+  width: min(100%, 600px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-wrap: anywhere;
+}
+.profile h3 {
+  font-size: 18px;
+  letter-spacing: -0.4px;
+  margin: 0;
+}
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #1e3158;
+  color: white;
+  border-radius: 21px;
+  padding: 18px;
+}
+.identity span {
+  font-size: 32px;
+  line-height: 54px;
+  width: 54px;
+  flex: none;
+  text-align: center;
+  background: #ffe6a7;
+  border-radius: 50%;
+}
+.profile .identity small {
+  color: #e2eaff;
+  margin-top: 3px;
+}
+.identity button {
+  margin-left: auto;
+  color: white;
+  background: #ffffff21;
+  padding: 10px;
+  flex: none;
+}
+header button.trophy {
+  color: #ffe69e;
+}
+.profileTabs,
+.metrics,
+.album {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+}
+.profileTabs button {
+  flex-direction: column;
+  font-size: 13px;
+  gap: 5px;
+  padding: 10px 0;
+}
+.metrics {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+.metrics div {
+  background: #e4effa;
+  border-radius: 16px;
+  padding: 14px;
+}
+.metrics div:nth-child(3n + 2) {
+  background: #e1f4ea;
+}
+.metrics div:nth-child(3n) {
+  background: #f2ebff;
+}
+.metrics strong {
+  font-size: 20px;
+  display: block;
+  margin-top: 5px;
+}
+.badgeCount {
+  background: #ffedbd;
+  padding: 4px 12px;
+  border-radius: 18px;
+  font-weight: 700;
+  font-size: 14px;
+}
+.profile table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.profile th,
+.profile td {
+  padding: 9px 2px;
+  border-bottom: 1px solid #e1e6ef;
+  font-size: 14px;
+}
+.profile thead th {
+  font-size: 13px;
+  color: #52617a;
+  background: #eef1f7;
+}
+.profile details {
+  background: #edf0f6;
+  padding: 14px;
+  border-radius: 14px;
+}
+.profile summary {
+  font-weight: 650;
+}
+.versus {
+  font-size: 14px;
+  margin-top: 10px;
+}
+.award {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #eef1f7;
+  padding: 12px;
+  border-radius: 17px;
+}
+.award span {
+  font-size: 28px;
+  filter: grayscale(1);
+}
+.award > :last-child {
+  margin-left: auto;
+  flex: none;
+}
+.award.earned {
+  background: #ffefc8;
+}
+.earned span {
+  filter: none;
+}
+.album {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.album button {
+  aspect-ratio: 1.42;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #425375;
+  color: white;
+  padding: 0;
+}
+.album img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  z-index: -1;
+}
+.album button:disabled {
+  opacity: 1;
+}
+.album button:disabled img {
+  filter: blur(6px) grayscale(0.65) brightness(0.65);
+  transform: scale(1.2);
+}
+.album button span {
+  position: absolute;
+  bottom: 0;
+  padding: 12px 2px 6px;
+  background: linear-gradient(transparent, #08132be0);
+  width: 100%;
+  font-size: 13px;
+}
+.album button svg {
+  margin-bottom: 14px;
+}
+.postcard {
+  width: min(95vw, 960px);
+  border: 0;
+  border-radius: 22px;
+  background: #fffdf8;
+  color: #192947;
+  padding: 15px;
+}
+.postcard::backdrop {
+  background: #09162eca;
+}
+.postcard img {
+  display: block;
+  width: 100%;
+  max-height: 69vh;
+  object-fit: contain;
+  margin: 10px 0;
+  border-radius: 12px;
+}
+.profile form {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+.profile form label {
+  flex: 1;
+  min-width: 0;
+}
+.profile input {
+  width: 100%;
+  padding: 11px 10px;
+  border: 1px solid #a9b6ca;
+  border-radius: 13px;
+  margin-top: 5px;
+}
+@media (max-width: 560px) {
+  .profile {
+    padding: 15px;
+    gap: 12px;
+    border-radius: 22px;
+  }
+  .profileTabs {
+    gap: 3px;
+  }
+  .profileTabs button {
+    font-size: clamp(10px, 2.85vw, 12px);
+    letter-spacing: -0.25px;
+    border-radius: 10px;
+  }
+  .identity {
+    padding: 12px;
+    gap: 9px;
+  }
+  .identity span {
+    font-size: 26px;
+    width: 44px;
+    line-height: 44px;
+  }
+  .metrics {
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  .metrics div {
+    padding: 10px;
+  }
+  .metrics strong {
+    font-size: 17px;
+  }
+  .profile th,
+  .profile td,
+  .profile thead th {
+    font-size: 12px;
+  }
+  .album {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+  .award {
+    gap: 8px;
+    padding: 10px;
+  }
+  header nav {
+    gap: 5px;
+  }
+  header button {
+    padding: 9px;
+  }
+  header .ruleLink {
+    font-size: 0;
+    gap: 0;
+  }
+  header .ruleLink svg {
+    display: block;
+  }
+  header nav > span {
+    position: absolute;
+    right: 16px;
+    top: 60px;
+    font-size: 11px;
+  }
+}

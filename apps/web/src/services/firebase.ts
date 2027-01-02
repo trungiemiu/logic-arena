@@ -21,10 +21,12 @@ const app =
   initializeApp({
     apiKey: local ? "demo-key" : env.VITE_FIREBASE_API_KEY,
     projectId: local ? "demo-catlogic" : env.VITE_FIREBASE_PROJECT_ID,
-    authDomain: env.VITE_FIREBASE_AUTH_DOMAIN,
+    authDomain: local
+      ? "demo-catlogic.firebaseapp.com"
+      : env.VITE_FIREBASE_AUTH_DOMAIN,
     appId: env.VITE_FIREBASE_APP_ID,
   });
-const auth = getAuth(app),
+export const auth = getAuth(app),
   db = getFirestore(app),
   functions = getFunctions(
     app,

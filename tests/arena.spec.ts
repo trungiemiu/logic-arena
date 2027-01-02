@@ -98,6 +98,22 @@ test("private room", async ({ browser }) => {
   await hit(a, "Đấu lại");
   await hit(b, "Đấu lại");
   await expect(a.locator(".code")).toBeVisible();
+  for (const [player, opponent, score] of [
+    [a, "Vy", "1 thắng, 0 thua"],
+    [b, "Minh", "0 thắng, 1 thua"],
+  ] as const) {
+    player.once("dialog", (d) => d.accept());
+    await player.locator(".brand").click();
+    await player.locator(".trophy").click();
+    await hit(player, "1v1");
+    await expect(player.locator(".profile summary")).toHaveText(
+      opponent + " · " + score,
+    );
+    await hit(player, "Album");
+    await expect(player.locator(".album button:enabled")).toHaveCount(
+      player === a ? 1 : 0,
+    );
+  }
   for (const p of [a, b, c]) await p.close();
 });
 
@@ -136,4 +152,37 @@ test("Logic Arena · skin and illustrated rules", async ({ page: p }) => {
   await hit(p, "Trở lại bàn chơi");
   await expect(p.locator(".cell:not(.fixed)").first()).toHaveText("🌙");
   await p.screenshot({ path: "test-results/play.png" });
+});
+test("guest records, achievements and album persist", async ({ page: p }) => {
+  await p.setViewportSize({ width: 320, height: 800 });
+  await p.goto("./");
+  await p.locator(".trophy").click();
+  await hit(p, "Hồ sơ");
+  await p.locator(".profile input").fill("Linh");
+  await hit(p, "Lưu");
+  await p.locator(".brand").click();
+  await p.locator(".m1").click();
+  await hit(p, "Chơi màn 1");
+  await solveBoard(p);
+  await expect(p.locator(".won")).toBeVisible();
+  const city = await p.locator(".city strong").textContent();
+  await p.reload();
+  await p.locator(".trophy").click();
+  await expect(p.locator(".profile h2")).toHaveText("Linh");
+  await expect(p.locator(".metrics strong").first()).toHaveText("1 / 3.700");
+  await expect(p.locator(".profile tbody tr").first()).toContainText("1/700");
+  await p.screenshot({ path: "test-results/profile.png", fullPage: true });
+  await hit(p, "Huy hiệu");
+  await expect(p.locator(".earned")).toContainText(["Khởi đầu", "Tia chớp"]);
+  await hit(p, "Album");
+  await expect(p.locator(".album button:enabled")).toHaveCount(1);
+  await expect(p.locator(".album button:disabled")).toHaveCount(11);
+  await p.locator(".album button:enabled").click();
+  await expect(p.locator(".postcard")).toContainText(city!);
+  await hit(p, "Đóng ảnh");
+  await hit(p, "Sau");
+  await expect(p.locator(".album button:enabled")).toHaveCount(0);
+  expect(await p.evaluate(() => document.documentElement.scrollWidth)).toBe(
+    320,
+  );
 });

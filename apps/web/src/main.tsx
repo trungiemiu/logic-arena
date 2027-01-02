@@ -1,7 +1,12 @@
+import { Profile } from "./components/Profile";
+import { record, activityTimer } from "./services/records";
+import { clearProgress } from "./services/storage";
+
 import { Rules } from "./components/Rules";
 import { useState, useEffect, useRef, type ReactNode } from "react";
 import { createRoot } from "react-dom/client";
 import {
+  Trophy,
   Swords,
   Settings2,
   Grid2X2,
@@ -29,6 +34,7 @@ import {
 import { bag, day, clock, read, save } from "./services/storage";
 import { chapter, draw } from "./services/bank";
 import "./styles.css";
+let cloud: typeof import("./services/cloud") | undefined;
 const modes = ["Đấu 1v1", "Chiến dịch", "Hằng ngày", "Vô tận", "Tùy chỉnh"];
 const icons = [Swords, Map, CalendarDays, Loop, SlidersHorizontal];
 const tips = [
@@ -121,6 +127,16 @@ function App({
     clearTimeout(toast.current);
     toast.current = window.setTimeout(() => warn(""), 4200);
   }
+  useEffect(() => {
+    if (page === "play" && match) return activityTimer(match.start);
+  }, [page, match?.saveKey]);
+  useEffect(() => {
+    function failed() {
+      tell("Không đủ bộ nhớ lưu tiến độ. Dữ liệu mới chỉ có trong phiên này.");
+    }
+    window.addEventListener("arena-storage-full", failed);
+    return () => window.removeEventListener("arena-storage-full", failed);
+  }, []);
   function home() {
     connecting.current++;
     session.current?.close();
@@ -228,6 +244,7 @@ function App({
     const key =
       m.date ||
       (m.level ? m.p.id : m.mode + "-" + m.p.size + m.p.difficulty + m.help);
+    record(m, ms);
     if (!m.practice) {
       const times = { ...best, [key]: Math.min(ms, best[key] ?? Infinity) };
       save("best", times);
@@ -273,8 +290,9 @@ function App({
     };
     try {
       const transport =
-        import.meta.env.VITE_FIREBASE_PROJECT_ID ||
-        import.meta.env.VITE_USE_EMULATORS === "true"
+        (import.meta.env.VITE_FIREBASE_PROJECT_ID &&
+          import.meta.env.VITE_FIREBASE_ROOMS === "true") ||
+        (import.meta.env.DEV && import.meta.env.VITE_USE_EMULATORS === "true")
           ? await import("./services/firebase")
           : await import("./services/peer");
       const id = host && !rejoin ? transport.makeCode() : code;
@@ -305,6 +323,10 @@ function App({
         setHomeCity(m.city);
         setMatch(m);
         if (r.winner >= 0) {
+          record(m, r.elapsed, {
+            won: r.winner === l.who,
+            opponent: r.players[1 - l.who].name,
+          });
           finish({ match: m, ms: r.elapsed });
           show("result");
         } else show("play");
@@ -470,6 +492,14 @@ function App({
           {!online && <span>Ngoại tuyến</span>}
           {front && (
             <>
+              <button
+                title="Kỷ lục"
+                aria-label="Kỷ lục"
+                className="trophy"
+                onClick={() => show("profile")}
+              >
+                <Trophy />
+              </button>
               <Rules skin={options.skin} onStart={() => campaign(unlocked)} />
               <button title="Cài đặt" onClick={() => show("settings")}>
                 <Settings2 />
@@ -799,6 +829,15 @@ function App({
               {primary("Bắt đầu", () => another(page))}
             </>,
           )}
+        {page === "profile" && (
+          <Profile
+            cities={cities}
+            skin={options.skin}
+            name={name}
+            rename={nick}
+            cloud={cloud}
+          />
+        )}
         {page === "settings" &&
           panel(
             "Cài đặt",
@@ -819,11 +858,13 @@ function App({
               <button
                 onClick={() => {
                   if (
-                    confirm("Xóa toàn bộ tiến độ và cài đặt trên thiết bị?")
+                    confirm(
+                      cloud?.displayName()
+                        ? "Xóa bản lưu trên thiết bị này? Dữ liệu đã đồng bộ sẽ được tải lại."
+                        : "Xóa toàn bộ tiến độ và cài đặt khách trên thiết bị này?",
+                    )
                   ) {
-                    Object.keys(localStorage)
-                      .filter((k) => k.startsWith("cat1:"))
-                      .forEach((k) => localStorage.removeItem(k));
+                    clearProgress();
                     location.reload();
                   }
                 }}
@@ -866,6 +907,9 @@ function App({
                       : m.mode + " · "}
                   {clock(result.ms)}
                 </b>
+                {(!room || room.winner === me) && !m.practice && (
+                  <small>📷 {city.city} · Đã lưu vào album</small>
+                )}
                 {status}
                 {room ? (
                   primary(
@@ -901,6 +945,20 @@ function App({
 const root = createRoot(document.getElementById("root")!);
 fetch("./backgrounds/manifest.json")
   .then((r) => r.json())
+  .then(async (cities: City[]) => {
+    if (
+      import.meta.env.VITE_FIREBASE_PROJECT_ID ||
+      (import.meta.env.DEV && import.meta.env.VITE_USE_EMULATORS === "true")
+    ) {
+      try {
+        cloud = await import("./services/cloud");
+        await cloud.boot();
+      } catch {
+        cloud = undefined;
+      }
+    }
+    return cities;
+  })
   .then((cities: City[]) =>
     root.render(
       <App cities={cities} homeCity={bag(cities.map((c) => c.id))} />,
