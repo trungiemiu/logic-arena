@@ -18,6 +18,7 @@ async function solveBoard(p: Page) {
 }
 test("solo", async ({ page: p }) => {
   await p.goto("./");
+  await hit(p, "Chơi với tư cách khách");
   await p.locator(".menu").waitFor();
   for (const width of [1280, 320, 390]) {
     await p.setViewportSize({ width, height: 820 });
@@ -64,14 +65,20 @@ test("private room", async ({ browser }) => {
     });
   }
   await a.goto("./");
+  await a.getByPlaceholder("Nhập biệt danh").fill("Minh");
+  await hit(a, "Bắt đầu chơi");
   await a.locator(".m0").click();
-  await a.getByPlaceholder("Tên của bạn").fill("Minh");
+  await expect(a.getByPlaceholder("Tên của bạn")).toHaveValue("Minh");
   await hit(a, "Tạo phòng riêng");
   await a.locator(".code").waitFor({ timeout: 24000 });
   console.log("room created");
   for (const p of [b, c]) {
     await p.goto(a.url());
-    await p.getByPlaceholder("Tên của bạn").fill(p === b ? "Vy" : "An");
+    await p.getByPlaceholder("Nhập biệt danh").fill(p === b ? "Vy" : "An");
+    await hit(p, "Bắt đầu chơi");
+    await expect(p.getByPlaceholder("Tên của bạn")).toHaveValue(
+      p === b ? "Vy" : "An",
+    );
     await hit(p, "Vào phòng");
     if (p === b) await p.locator(".code").waitFor({ timeout: 24000 });
     else
@@ -120,6 +127,7 @@ test("private room", async ({ browser }) => {
 test("Logic Arena · skin and illustrated rules", async ({ page: p }) => {
   await p.setViewportSize({ width: 320, height: 760 });
   await p.goto("./");
+  await hit(p, "Chơi với tư cách khách");
   await expect(p).toHaveTitle("Logic Arena");
   const avatar = p.locator(".avatar");
   const picker = p.locator("#skin-picker");
@@ -156,6 +164,7 @@ test("Logic Arena · skin and illustrated rules", async ({ page: p }) => {
 test("guest records, achievements and album persist", async ({ page: p }) => {
   await p.setViewportSize({ width: 320, height: 800 });
   await p.goto("./");
+  await hit(p, "Chơi với tư cách khách");
   await p.locator(".trophy").click();
   await hit(p, "Hồ sơ");
   await p.locator(".profile input").fill("Linh");
@@ -185,4 +194,48 @@ test("guest records, achievements and album persist", async ({ page: p }) => {
   expect(await p.evaluate(() => document.documentElement.scrollWidth)).toBe(
     320,
   );
+});
+
+test("guest switch isolates records and resume without losing legacy data", async ({
+  page: p,
+}) => {
+  await p.setViewportSize({ width: 320, height: 760 });
+  await p.goto("./");
+  await p.locator(".guestCard").waitFor();
+  await p.screenshot({ path: "test-results/welcome.png", fullPage: true });
+  await p.evaluate(() => {
+    localStorage.setItem("cat1:unlocked", "2");
+    localStorage.setItem("cat1:best", JSON.stringify({ "v3-6-1": 40000 }));
+  });
+  await p.reload();
+  await p.getByPlaceholder("Nhập biệt danh").fill("An");
+  await hit(p, "Bắt đầu chơi");
+  await p.locator(".m1").click();
+  await hit(p, "Chơi màn 2");
+  await p.locator(".cell:not(.fixed)").first().press("Enter");
+  await p.locator(".brand").click();
+  await p.locator(".greeting").click();
+  await hit(p, "Thêm hồ sơ");
+  await p.getByPlaceholder("Nhập biệt danh").fill(" an ");
+  await hit(p, "Tạo hồ sơ");
+  await expect(p.getByRole("alert")).toContainText("đã được dùng");
+  await hit(p, "Tạo tên ngẫu nhiên");
+  await expect(p.locator(".greeting")).toContainText(/Penguin_\d{4}/);
+  await expect(p.locator(".continue")).toHaveCount(0);
+  await p.reload();
+  await expect(p.locator(".greeting")).toContainText(/Penguin_\d{4}/);
+  await p.locator(".trophy").click();
+  await expect(p.locator(".metrics strong").first()).toHaveText("0 / 3.700");
+  await hit(p, "Hồ sơ");
+  await p.locator(".profile input").fill("Vy");
+  await hit(p, "Lưu");
+  await hit(p, "Chuyển hồ sơ");
+  await p.locator(".guestList button").filter({ hasText: "An" }).click();
+  await expect(p.locator(".greeting")).toContainText("An");
+  await p.reload();
+  await p.locator(".continue").click();
+  await expect(p.locator(".cell:not(.fixed)").first()).toHaveText("🐧");
+  await p.locator(".brand").click();
+  await p.locator(".trophy").click();
+  await expect(p.locator(".metrics strong").first()).toHaveText("1 / 3.700");
 });

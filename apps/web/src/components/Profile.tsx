@@ -1,3 +1,4 @@
+import { nameError } from "../services/guests";
 import { useState, useEffect, useRef } from "react";
 import {
   LockKeyhole,
@@ -146,12 +147,14 @@ export function Profile({
   skin,
   name,
   rename,
+  switchGuest,
   cloud,
 }: {
   cities: City[];
   skin: string;
   name: string;
   rename: (s: string) => void;
+  switchGuest: () => void;
   cloud?: Cloud;
 }) {
   const [tab, setTab] = useState(0),
@@ -346,6 +349,13 @@ export function Profile({
             onSubmit={(e) => {
               e.preventDefault();
               const value = alias.trim();
+              if (!user) {
+                const error = nameError(value, true);
+                if (error) {
+                  notify(error);
+                  return;
+                }
+              }
               rename(value);
               save("nickname", value);
               notify("Đã lưu biệt danh.");
@@ -362,6 +372,7 @@ export function Profile({
             </label>
             <button className="primary">Lưu</button>
           </form>
+          {!user && <button onClick={switchGuest}>Chuyển hồ sơ</button>}
           {cloud ? (
             user ? (
               <>

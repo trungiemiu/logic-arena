@@ -1,3 +1,5 @@
+import { GuestForm, GuestList } from "./components/Guests";
+import { UsersRound } from "lucide-react";
 import { Profile } from "./components/Profile";
 import { record, activityTimer } from "./services/records";
 import { clearProgress } from "./services/storage";
@@ -90,9 +92,11 @@ async function fresh(s: Settings, used: string[]) {
 function App({
   cities,
   homeCity: initialCity,
+  reloadGuest,
 }: {
   cities: City[];
   homeCity: string;
+  reloadGuest: () => void;
 }) {
   const [homeCity, setHomeCity] = useState(initialCity);
   const drawCity = () => bag(cities.map((c) => c.id));
@@ -103,6 +107,8 @@ function App({
     [s, configure] = useState<Settings>(() => read("config", initial));
   const [name, nick] = useState(() => read("nickname", "")),
     [code, setCode] = useState(invite);
+  const [roomAlias, setRoomAlias] = useState<string>();
+  const roomName = roomAlias ?? name;
   const [live, update] = useState<Live>(),
     session = useRef<Session | null>(null);
   const [match, setMatch] = useState<Match>(),
@@ -144,6 +150,7 @@ function App({
     update(undefined);
     finish(undefined);
     setMatch(undefined);
+    setRoomAlias(undefined);
     show("home");
     warn("");
     wait(false);
@@ -275,12 +282,12 @@ function App({
   }
   const connecting = useRef(0);
   async function connect(host: boolean, rejoin = false) {
-    if (!name.trim()) return tell("Nhập biệt danh trước nhé.");
+    if (!roomName.trim()) return tell("Nhập biệt danh trước nhé.");
     if (!host && !/^[A-HJ-NP-Z2-9]{6}$/.test(code))
       return tell("Mã phòng gồm 6 ký tự.");
     session.current?.close();
     wait(true);
-    save("nickname", name.trim());
+
     const attempt = ++connecting.current;
     const fail = (message: string) => {
       if (connecting.current === attempt) {
@@ -334,7 +341,7 @@ function App({
       const handle = await transport.connect(
         id,
         host,
-        name.trim(),
+        roomName.trim(),
         s,
         receive,
         fail,
@@ -466,6 +473,17 @@ function App({
       </section>
     );
   }
+  const user = cloud?.displayName();
+  if (!name.trim() && !user)
+    return (
+      <>
+        <CityReveal city={city} visible={options.background} result={false} />
+        <main>
+          <GuestForm first done={() => nick(read("nickname", ""))} />
+        </main>
+        {msg && <aside role="alert">{msg}</aside>}
+      </>
+    );
   const front = page === "home",
     m = result?.match;
   return (
@@ -520,6 +538,16 @@ function App({
                 <em>Arena</em>
                 <span>✦</span>
               </h1>
+              <button
+                className="greeting"
+                title={user ? "Hồ sơ" : "Chuyển hồ sơ"}
+                onClick={() => show(user ? "profile" : "guests")}
+              >
+                <span>
+                  {options.skin} Xin chào, {name || user}!
+                </span>
+                <UsersRound size={17} />
+              </button>
             </div>
             <section className="card menu">
               <div className="row">
@@ -591,8 +619,8 @@ function App({
                 Biệt danh
                 <input
                   maxLength={22}
-                  value={name}
-                  onChange={(e) => nick(e.target.value)}
+                  value={roomName}
+                  onChange={(e) => setRoomAlias(e.target.value)}
                   placeholder="Tên của bạn"
                 />
               </label>
@@ -829,12 +857,14 @@ function App({
               {primary("Bắt đầu", () => another(page))}
             </>,
           )}
+        {page === "guests" && !user && <GuestList done={reloadGuest} />}
         {page === "profile" && (
           <Profile
             cities={cities}
             skin={options.skin}
             name={name}
             rename={nick}
+            switchGuest={() => show("guests")}
             cloud={cloud}
           />
         )}
@@ -861,7 +891,7 @@ function App({
                     confirm(
                       cloud?.displayName()
                         ? "Xóa bản lưu trên thiết bị này? Dữ liệu đã đồng bộ sẽ được tải lại."
-                        : "Xóa toàn bộ tiến độ và cài đặt khách trên thiết bị này?",
+                        : "Xóa tiến độ và cài đặt của hồ sơ đang chọn? Các hồ sơ khác vẫn được giữ.",
                     )
                   ) {
                     clearProgress();
@@ -942,6 +972,22 @@ function App({
     </>
   );
 }
+function Game({ cities }: { cities: City[] }) {
+  const [session, setSession] = useState(() => ({
+    key: 0,
+    city: bag(cities.map((c) => c.id)),
+  }));
+  return (
+    <App
+      cities={cities}
+      key={session.key}
+      homeCity={session.city}
+      reloadGuest={() =>
+        setSession({ key: session.key + 1, city: bag(cities.map((c) => c.id)) })
+      }
+    />
+  );
+}
 const root = createRoot(document.getElementById("root")!);
 fetch("./backgrounds/manifest.json")
   .then((r) => r.json())
@@ -959,11 +1005,7 @@ fetch("./backgrounds/manifest.json")
     }
     return cities;
   })
-  .then((cities: City[]) =>
-    root.render(
-      <App cities={cities} homeCity={bag(cities.map((c) => c.id))} />,
-    ),
-  )
+  .then((cities: City[]) => root.render(<Game cities={cities} />))
   .catch(() =>
     root.render(
       <button onClick={() => location.reload()}>

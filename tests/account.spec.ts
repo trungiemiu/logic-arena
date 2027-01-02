@@ -15,6 +15,8 @@ async function login(p: Page, email: string, add: boolean, include: boolean) {
   const form = await popup;
   if (add) {
     await form.getByText("Add new account").click();
+    if (!(await form.locator("#email-input").isVisible()))
+      await form.getByText("Add new account").click();
     await form.locator("#email-input").fill(email);
     await form.locator("#display-name-input").fill("Test Player");
     await form.getByText("Sign in with Google.com", { exact: true }).click();
@@ -37,6 +39,10 @@ test("merge guest, sync to second browser, isolate accounts", async ({
   }
   const email = "player-" + Date.now() + "@example.test";
   await a.goto(baseURL);
+  await click(a, "Chơi với tư cách khách");
+  await a.locator(".greeting").click();
+  await click(a, "Thêm hồ sơ");
+  await click(a, "Tạo tên ngẫu nhiên");
   await profile(a);
   await a.locator(".profile input").fill("Minh");
   await click(a, "Lưu");
@@ -45,7 +51,12 @@ test("merge guest, sync to second browser, isolate accounts", async ({
   await click(a, "Chơi màn 1");
   await a.locator(".grid").waitFor();
   const puzzle = await a.evaluate(
-    () => JSON.parse(localStorage.getItem("cat1:resume")!).p,
+    () =>
+      JSON.parse(
+        localStorage.getItem(
+          JSON.parse(localStorage.getItem("arena.activeGuest")!) + "resume",
+        )!,
+      ).p,
   );
   for (const i of solve(puzzle).solutions[0])
     if (!puzzle.clues.includes(i))
@@ -57,6 +68,7 @@ test("merge guest, sync to second browser, isolate accounts", async ({
   await login(a, email, true, true);
   await expect(a.locator(".continue")).toBeVisible();
   await b.goto(baseURL);
+  await click(b, "Chơi với tư cách khách");
   await login(b, email, false, false);
   await expect(b.locator(".continue")).toBeVisible({ timeout: 8500 });
   await b.locator(".continue").click();

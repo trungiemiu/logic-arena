@@ -1,38 +1,49 @@
 let prefix = "cat1:";
 let listener: ((key: string) => void) | undefined;
-export function useAccount(uid: string, notify?: (key: string) => void) {
-  prefix = uid ? "arenaUser:" + uid + ":" : "cat1:";
-  memory.clear();
+export function switchStore(next: string, notify?: (key: string) => void) {
+  prefix = next;
   listener = notify;
 }
-export function clearProgress() {
-  Object.keys(localStorage)
-    .filter((k) => k.startsWith(prefix))
-    .forEach((k) => localStorage.removeItem(k));
-  memory.clear();
+export function useAccount(uid: string, notify?: (key: string) => void) {
+  switchStore(uid ? "arenaUser:" + uid + ":" : "cat1:", notify);
 }
 const memory = new Map<string, string>();
-export function read<T>(key: string, fallback: T): T {
+export function clearProgress() {
+  const name = read("nickname", "");
+  const keys = new Set([...memory.keys(), ...Object.keys(localStorage)]);
+  for (const k of keys)
+    if (k.startsWith(prefix)) {
+      memory.delete(k);
+      localStorage.removeItem(k);
+    }
+  if (name) writeAt(prefix + "nickname", name);
+}
+export function readAt<T>(key: string, fallback: T): T {
   try {
     return (
-      JSON.parse(
-        memory.get(key) ?? localStorage.getItem(prefix + key) ?? "null",
-      ) ?? fallback
+      JSON.parse(memory.get(key) ?? localStorage.getItem(key) ?? "null") ??
+      fallback
     );
   } catch {
-    return JSON.parse(memory.get(key) ?? "null") ?? fallback;
+    return fallback;
   }
 }
-export function save(key: string, value: unknown) {
+export function read<T>(key: string, fallback: T): T {
+  return readAt(prefix + key, fallback);
+}
+export function writeAt(key: string, value: unknown) {
   const raw = JSON.stringify(value);
-  memory.set(key, raw);
   try {
-    localStorage.setItem(prefix + key, raw);
+    localStorage.setItem(key, raw);
     memory.delete(key);
   } catch {
+    memory.set(key, raw);
     if (typeof window !== "undefined")
       window.dispatchEvent(new Event("arena-storage-full"));
   }
+}
+export function save(key: string, value: unknown) {
+  writeAt(prefix + key, value);
   listener?.(key);
 }
 export const clock = (ms: number) =>

@@ -37,6 +37,10 @@ Playwright dùng Edge trên Windows. Bài kiểm thử phòng WebRTC cần Inter
 
 ## Hồ sơ, kỷ lục và album
 
+Lần đầu mở game, nhập biệt danh hoặc chọn **Chơi với tư cách khách** để nhận tên ngẫu nhiên. Nhấn lời chào trên trang chủ hoặc chọn **🏆 → Hồ sơ → Chuyển hồ sơ** để thêm người chơi trên cùng máy. Game giữ dữ liệu cũ cho hồ sơ đầu tiên. Đổi tên không làm mất tiến độ. Trong phòng 1v1, biệt danh tự điền có thể sửa riêng cho trận đấu.
+
+Mỗi hồ sơ có tiến độ, ván dở, kỷ lục, huy hiệu, album và cài đặt riêng. Không có mật khẩu cho hồ sơ khách. Người dùng chung trình duyệt đều có thể chuyển hồ sơ. Nếu kết nối Google sau này, tùy chọn gộp chỉ lấy dữ liệu của hồ sơ khách đang chọn.
+
 Chọn 🏆 ở trang chủ. Chế độ khách lưu dữ liệu trong trình duyệt, không yêu cầu đăng nhập. Xóa dữ liệu trang sẽ xóa tiến độ khách. Lịch sử đối đầu nhóm theo biệt danh, vì vậy hai người trùng tên sẽ nằm cùng nhóm. Thời gian chơi cộng dồn khi mở bàn chơi ở tab đang hiển thị. Thời gian giải theo đồng hồ từng ván. Huy hiệu và album dựa trên ván thắng, không tính luyện tập Daily. Ván cũ chỉ có kỷ lục được lưu từ trước.
 
 ## Kiểm tra đồng bộ Google giả lập
